@@ -365,6 +365,11 @@ function FlashcardStudy({ categoryId }: { categoryId: string }) {
                       Pista: {currentCard.hint}
                     </p>
                   )}
+                  {isFlipped && currentCard?.explanation && (
+                    <p className="relative z-10 text-xs sm:text-sm text-muted-foreground dark:text-gray-700 mt-4 leading-relaxed max-w-lg" data-testid="text-study-explanation">
+                      {currentCard.explanation}
+                    </p>
+                  )}
                   <p className="relative z-10 text-xs text-muted-foreground dark:text-gray-500 mt-6" data-testid="text-flip-instruction">
                     {isFlipped ? "Toca para ver la pregunta" : "Toca para ver la respuesta"}
                   </p>

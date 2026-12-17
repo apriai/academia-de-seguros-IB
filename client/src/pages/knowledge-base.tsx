@@ -15,6 +15,7 @@ import { useToast } from "@/hooks/use-toast";
 import { motion } from "framer-motion";
 
 const TAG_OPTIONS = [
+  { value: "guias", label: "Guías de Estudio" },
   { value: "general", label: "General" },
   { value: "propiedad", label: "Propiedad" },
   { value: "responsabilidad", label: "Responsabilidad" },

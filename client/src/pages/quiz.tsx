@@ -412,9 +412,22 @@ function QuizSession({ categoryId }: { categoryId: string }) {
   });
 
   const questions: QuizQuestion[] = useMemo(() => {
-    if (!flashcards || flashcards.length < 2) return [];
+    if (!flashcards || flashcards.length < 1) return [];
     const shuffled = [...flashcards].sort(() => Math.random() - 0.5);
     return shuffled.map((fc) => {
+      if (
+        Array.isArray(fc.options) &&
+        fc.options.length >= 2 &&
+        typeof fc.correctIndex === "number" &&
+        fc.correctIndex >= 0 &&
+        fc.correctIndex < fc.options.length
+      ) {
+        return {
+          flashcard: fc,
+          options: fc.options,
+          correctIndex: fc.correctIndex,
+        };
+      }
       const wrongAnswers = flashcards
         .filter((f) => f.id !== fc.id)
         .sort(() => Math.random() - 0.5)
@@ -658,8 +671,14 @@ function QuizSession({ categoryId }: { categoryId: string }) {
             <motion.div
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
-              className="mt-4"
+              className="mt-4 space-y-3"
             >
+              {currentQuestion.flashcard.explanation && (
+                <div className="rounded-md border bg-muted/50 p-3.5 text-sm leading-relaxed" data-testid="text-explanation">
+                  <span className="font-semibold text-foreground">Explicación: </span>
+                  <span className="text-muted-foreground">{currentQuestion.flashcard.explanation}</span>
+                </div>
+              )}
               <Button className="w-full" onClick={handleNext} data-testid="button-next-question">
                 {currentIndex === total - 1 ? "Ver resultados" : "Siguiente pregunta"}
               </Button>

@@ -10,6 +10,7 @@ import { useState, useMemo } from "react";
 import type { KnowledgeBaseResource } from "@shared/schema";
 
 const TAG_OPTIONS = [
+  { value: "guias", label: "Guías de Estudio" },
   { value: "general", label: "General" },
   { value: "propiedad", label: "Propiedad" },
   { value: "responsabilidad", label: "Responsabilidad" },

@@ -1,5 +1,5 @@
 import { sql } from "drizzle-orm";
-import { pgTable, text, varchar, integer, boolean, timestamp } from "drizzle-orm/pg-core";
+import { pgTable, text, varchar, integer, boolean, timestamp, jsonb } from "drizzle-orm/pg-core";
 import { createInsertSchema } from "drizzle-zod";
 import { z } from "zod";
 
@@ -18,6 +18,10 @@ export const flashcards = pgTable("flashcards", {
   question: text("question").notNull(),
   answer: text("answer").notNull(),
   hint: text("hint"),
+  options: jsonb("options").$type<string[]>(),
+  correctIndex: integer("correct_index"),
+  explanation: text("explanation"),
+  source: text("source"),
 });
 
 export const quizAttempts = pgTable("quiz_attempts", {
@@ -48,19 +52,19 @@ export const knowledgeBaseResources = pgTable("knowledge_base_resources", {
   uploadedAt: timestamp("uploaded_at").notNull().defaultNow(),
 });
 
-export const insertCategorySchema = createInsertSchema(categories).omit({ id: true });
-export const insertFlashcardSchema = createInsertSchema(flashcards).omit({ id: true });
-export const insertQuizAttemptSchema = createInsertSchema(quizAttempts).omit({ id: true, completedAt: true });
-export const insertStudyProgressSchema = createInsertSchema(studyProgress).omit({ id: true, lastStudied: true });
+export const insertCategorySchema = createInsertSchema(categories);
+export const insertFlashcardSchema = createInsertSchema(flashcards);
+export const insertQuizAttemptSchema = createInsertSchema(quizAttempts).omit({ completedAt: true });
+export const insertStudyProgressSchema = createInsertSchema(studyProgress).omit({ lastStudied: true });
 
 export type Category = typeof categories.$inferSelect;
 export type InsertCategory = z.infer<typeof insertCategorySchema>;
 export type Flashcard = typeof flashcards.$inferSelect;
-export type InsertFlashcard = z.infer<typeof insertFlashcardSchema>;
+export type InsertFlashcard = typeof flashcards.$inferInsert;
 export type QuizAttempt = typeof quizAttempts.$inferSelect;
 export type InsertQuizAttempt = z.infer<typeof insertQuizAttemptSchema>;
 export type StudyProgress = typeof studyProgress.$inferSelect;
 export type InsertStudyProgress = z.infer<typeof insertStudyProgressSchema>;
-export const insertKnowledgeBaseResourceSchema = createInsertSchema(knowledgeBaseResources).omit({ id: true, uploadedAt: true });
+export const insertKnowledgeBaseResourceSchema = createInsertSchema(knowledgeBaseResources).omit({ uploadedAt: true });
 export type KnowledgeBaseResource = typeof knowledgeBaseResources.$inferSelect;
 export type InsertKnowledgeBaseResource = z.infer<typeof insertKnowledgeBaseResourceSchema>;
