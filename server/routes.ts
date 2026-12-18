@@ -163,7 +163,7 @@ export async function registerRoutes(
   });
 
   app.delete("/api/knowledge-base/:id", requireAdmin, async (req, res) => {
-    await storage.deleteKnowledgeBaseResource(parseInt(req.params.id));
+    await storage.deleteKnowledgeBaseResource(parseInt(String(req.params.id)));
     res.json({ success: true });
   });
 
