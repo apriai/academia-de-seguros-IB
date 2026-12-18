@@ -28,7 +28,7 @@ export default function ProgressPage() {
   const isLoading = statsLoading || attemptsLoading;
 
   const getCategoryName = (catId: number) => {
-    return categories?.find((c) => c.id === catId)?.name || "Categoria";
+    return categories?.find((c) => c.id === catId)?.name || "Categoría";
   };
 
   const averageScore = attempts && attempts.length > 0
@@ -107,7 +107,7 @@ export default function ProgressPage() {
               <Card className="p-8 text-center">
                 <Trophy className="w-10 h-10 text-muted-foreground/30 mx-auto mb-3" />
                 <p className="text-muted-foreground text-sm" data-testid="text-no-quizzes">
-                  Aun no has completado ningun quiz.
+                  Aún no has completado ningún quiz.
                 </p>
                 <Link href="/quiz">
                   <Button variant="outline" size="sm" className="mt-4" data-testid="button-start-first-quiz">

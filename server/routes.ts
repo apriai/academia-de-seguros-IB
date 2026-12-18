@@ -71,7 +71,8 @@ export async function registerRoutes(
 
   app.get("/api/categories", async (_req, res) => {
     const cats = await storage.getCategories();
-    res.json(cats);
+    const quizCounts = await storage.getQuizQuestionCounts();
+    res.json(cats.map((cat) => ({ ...cat, quizCount: quizCounts[cat.id] ?? cat.cardCount })));
   });
 
   app.get("/api/categories/:id", async (req, res) => {

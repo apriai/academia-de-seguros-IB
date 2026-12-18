@@ -21,8 +21,8 @@ const TAG_OPTIONS = [
   { value: "responsabilidad", label: "Responsabilidad" },
   { value: "auto", label: "Auto" },
   { value: "regulaciones", label: "Regulaciones FL" },
-  { value: "etica", label: "Etica" },
-  { value: "examenes", label: "Examenes de practica" },
+  { value: "etica", label: "Ética" },
+  { value: "examenes", label: "Exámenes de práctica" },
   { value: "otros", label: "Otros" },
 ];
 
@@ -159,13 +159,13 @@ export default function KnowledgeBasePage() {
               <h2 className="font-medium text-sm mb-4">Nuevo recurso</h2>
               <div className="space-y-3">
                 <Input
-                  placeholder="Titulo del recurso"
+                  placeholder="Título del recurso"
                   value={uploadTitle}
                   onChange={(e) => setUploadTitle(e.target.value)}
                   data-testid="input-upload-title"
                 />
                 <Textarea
-                  placeholder="Descripcion breve del contenido"
+                  placeholder="Descripción breve del contenido"
                   value={uploadDescription}
                   onChange={(e) => setUploadDescription(e.target.value)}
                   className="resize-none"
@@ -175,7 +175,7 @@ export default function KnowledgeBasePage() {
                 <div className="flex items-center gap-3 flex-wrap">
                   <Select value={uploadTag} onValueChange={setUploadTag}>
                     <SelectTrigger className="w-48" data-testid="select-upload-tag">
-                      <SelectValue placeholder="Categoria" />
+                      <SelectValue placeholder="Categoría" />
                     </SelectTrigger>
                     <SelectContent>
                       {TAG_OPTIONS.map((opt) => (
@@ -242,7 +242,7 @@ export default function KnowledgeBasePage() {
               <SelectValue placeholder="Todas" />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="all" data-testid="option-filter-all">Todas las categorias</SelectItem>
+              <SelectItem value="all" data-testid="option-filter-all">Todas las categorías</SelectItem>
               {TAG_OPTIONS.map((opt) => (
                 <SelectItem key={opt.value} value={opt.value} data-testid={`option-filter-${opt.value}`}>
                   {opt.label}
@@ -263,7 +263,7 @@ export default function KnowledgeBasePage() {
             <FolderOpen className="w-12 h-12 text-muted-foreground/30 mx-auto mb-3" />
             <p className="text-muted-foreground text-sm" data-testid="text-kb-empty">
               {resources?.length === 0
-                ? "Aun no hay recursos disponibles. Sube el primero."
+                ? "Aún no hay recursos disponibles. Sube el primero."
                 : "No se encontraron recursos con ese filtro."}
             </p>
           </Card>

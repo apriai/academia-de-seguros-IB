@@ -37,7 +37,7 @@ function RankEntry({ attempt, rank, categoryId }: { attempt: QuizAttempt; rank: 
         <RIcon className="w-3 h-3 text-white" />
       </div>
       <span className="text-sm truncate flex-1" data-testid={`text-rank-name-${categoryId}-${rank}`}>
-        {attempt.playerName || "Anonimo"}
+        {attempt.playerName || "Anónimo"}
       </span>
       <span className="text-sm font-semibold flex-shrink-0" data-testid={`text-rank-score-${categoryId}-${rank}`}>{score}%</span>
       <span className="text-xs text-muted-foreground flex-shrink-0">{attempt.correctAnswers}/{attempt.totalQuestions}</span>
@@ -65,7 +65,7 @@ function CategoryLeaderboard({ category, attempts, index }: { category: Category
 
         {attempts.length === 0 ? (
           <p className="text-xs text-muted-foreground py-2 text-center" data-testid={`text-no-records-${category.id}`}>
-            Sin records aun
+            Sin récords aún
           </p>
         ) : (
           <div className="divide-y">
@@ -98,7 +98,7 @@ export default function RankingPage() {
           <h1 className="text-lg font-semibold tracking-tight" data-testid="text-ranking-title">Ranking</h1>
         </div>
         <p className="text-xs text-muted-foreground mb-4" data-testid="text-ranking-subtitle">
-          Los 3 mejores puntajes de cada categoria.
+          Los 3 mejores puntajes de cada categoría.
         </p>
 
         {isLoading ? (

@@ -32,7 +32,7 @@ export default function Home() {
             <Link href="/practica-oral">
               <Button variant="outline" size="lg" data-testid="button-start-ai">
                 <Mic className="w-4 h-4 mr-2" />
-                Practica con IA
+                Práctica con IA
               </Button>
             </Link>
           </div>
@@ -65,8 +65,8 @@ export default function Home() {
                 </div>
                 <div className="flex-1 min-w-0">
                   <h3 className="font-medium text-sm leading-snug">Formato del Examen</h3>
-                  <p className="text-xs text-muted-foreground mt-1 leading-relaxed">-150 preguntas de opcion multiple. Necesitas un 70% (105 respuestas correctas) para aprobar.
-                  -15 preguntas"Piloto" o de prueba que NO cuentan pero no sabes cuáles son.</p>
+                  <p className="text-xs text-muted-foreground mt-1 leading-relaxed">150 preguntas de opción múltiple. Necesitas un 70% (105 respuestas correctas) para aprobar.
+                  15 preguntas “piloto” o de prueba que NO cuentan, pero no sabes cuáles son.</p>
                 </div>
               </div>
             </Card>
@@ -91,7 +91,7 @@ export default function Home() {
                   <Target className="w-5 h-5" />
                 </div>
                 <div className="flex-1 min-w-0">
-                  <h3 className="font-medium text-sm leading-snug">Costo y Administracion</h3>
+                  <h3 className="font-medium text-sm leading-snug">Costo y administración</h3>
                   <p className="text-xs text-muted-foreground mt-1 leading-relaxed">
                     El examen cuesta $55.75 y es administrado por Pearson VUE. Se puede tomar en centros de prueba autorizados en todo Florida.
                   </p>
@@ -105,7 +105,7 @@ export default function Home() {
                   <CheckCircle className="w-5 h-5" />
                 </div>
                 <div className="flex-1 min-w-0">
-                  <h3 className="font-medium text-sm leading-snug">Que Cubre la Licencia 2-14</h3>
+                  <h3 className="font-medium text-sm leading-snug">Qué cubre la licencia 2-14</h3>
                   <p className="text-xs text-muted-foreground mt-1 leading-relaxed">Te autoriza a vender seguros de Vida y Anualidades Variables en el estado de Florida. Incluye productos de vida y salud.</p>
                 </div>
               </div>
@@ -130,15 +130,15 @@ export default function Home() {
                   </p>
                   <p className="text-xs text-muted-foreground leading-relaxed flex items-center gap-1.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-violet-500 flex-shrink-0" />
-                    Anualidades y Jubilacion (30)
+                    Anualidades y jubilación (30)
                   </p>
                   <p className="text-xs text-muted-foreground leading-relaxed flex items-center gap-1.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-rose-500 flex-shrink-0" />
-                    Leyes de Florida, Etica y Regulacion (35)
+                    Leyes de Florida, ética y regulación (35)
                   </p>
                   <p className="text-xs text-muted-foreground leading-relaxed flex items-center gap-1.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-cyan-500 flex-shrink-0" />
-                    Preguntas de Practica del Examen (57)
+                    Preguntas de práctica del examen (57)
                   </p>
                 </div>
               </div>
@@ -152,7 +152,7 @@ export default function Home() {
               </div>
               <div className="flex-1 min-w-0">
                 <h3 className="font-medium text-sm leading-snug mb-1">Requisitos Previos</h3>
-                <p className="text-xs text-muted-foreground leading-relaxed">Debes tener al menos 18 anos de edad y pasar una verificacion de antecedentes (fingerprinting). La licencia se renueva cada 2 anos.</p>
+                <p className="text-xs text-muted-foreground leading-relaxed">Debes tener al menos 18 años de edad y pasar una verificación de antecedentes (fingerprinting). La licencia se renueva cada 2 años.</p>
               </div>
             </div>
           </Card>
@@ -173,7 +173,7 @@ export default function Home() {
             <Link href="/practica-oral">
               <Button variant="outline" data-testid="button-start-ai-bottom">
                 <Mic className="w-4 h-4 mr-2" />
-                Practica con IA
+                Práctica con IA
               </Button>
             </Link>
           </div>

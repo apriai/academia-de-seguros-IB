@@ -77,7 +77,7 @@ function CategoryList() {
     <div className="h-full">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8">
         <h1 className="text-xl font-semibold tracking-tight mb-1" data-testid="text-study-title">Estudiar con FLASHCARDS</h1>
-        <p className="text-sm text-muted-foreground mb-6" data-testid="text-study-subtitle">Selecciona una categoria para comenzar con las flashcards.</p>
+        <p className="text-sm text-muted-foreground mb-6" data-testid="text-study-subtitle">Selecciona una categoría para comenzar con las flashcards.</p>
 
         {isLoading ? (
           <div className="space-y-3">
@@ -279,7 +279,7 @@ function FlashcardStudy({ categoryId }: { categoryId: string }) {
             <h1 className="font-semibold text-base" data-testid="text-empty-category">{category?.name || "Estudio"}</h1>
           </div>
           <div className="flex items-center justify-center h-[50vh]">
-            <p className="text-muted-foreground text-sm" data-testid="text-no-cards">No hay tarjetas en esta categoria.</p>
+            <p className="text-muted-foreground text-sm" data-testid="text-no-cards">No hay tarjetas en esta categoría.</p>
           </div>
         </div>
       </div>

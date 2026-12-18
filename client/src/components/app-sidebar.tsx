@@ -1,5 +1,5 @@
 import { Link, useLocation } from "wouter";
-import { BookOpen, Brain, Home, Shield, FolderOpen, Trophy, FileText, LogOut, Mic } from "lucide-react";
+import { BookOpen, Brain, Home, Shield, FolderOpen, Trophy, FileText, LogOut, Mic, Target } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useAuth } from "@/lib/auth";
 import {
@@ -18,10 +18,11 @@ import { ThemeToggle } from "@/components/theme-toggle";
 
 const navItems = [
   { title: "Inicio", url: "/", icon: Home },
-  { title: "Documentacion", url: "/documentacion", icon: FileText },
+  { title: "Documentación", url: "/documentacion", icon: FileText },
   { title: "Estudiar", url: "/study", icon: BookOpen },
   { title: "Quizzes", url: "/quiz", icon: Brain },
-  { title: "Practica con IA", url: "/practica-oral", icon: Mic },
+  { title: "Práctica con IA", url: "/practica-oral", icon: Mic },
+  { title: "Progreso", url: "/progress", icon: Target },
   { title: "Ranking", url: "/ranking", icon: Trophy },
 ];
 
@@ -46,7 +47,7 @@ export function AppSidebar() {
       </SidebarHeader>
       <SidebarContent>
         <SidebarGroup>
-          <SidebarGroupLabel>Navegacion</SidebarGroupLabel>
+          <SidebarGroupLabel>Navegación</SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu>
               {navItems.map((item) => {
@@ -81,7 +82,7 @@ export function AppSidebar() {
               >
                 <Link href="/knowledge-base">
                   <FolderOpen className="w-4 h-4" />
-                  <span>Knowledge Base</span>
+                  <span>Base de conocimiento</span>
                 </Link>
               </SidebarMenuButton>
             </SidebarMenuItem>
@@ -100,7 +101,7 @@ export function AppSidebar() {
           data-testid="button-logout"
         >
           <LogOut className="w-3.5 h-3.5 mr-2" />
-          Cerrar sesion
+          Cerrar sesión
         </Button>
         )}
       </SidebarFooter>

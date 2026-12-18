@@ -18,15 +18,15 @@ export default function PracticaOralPage() {
     <div className="h-full flex flex-col items-center justify-center px-4">
       <div className="text-center mb-6">
         <Badge variant="secondary" className="mb-3" data-testid="badge-practica-oral">
-          Practica con IA
+          Práctica con IA
         </Badge>
         <h1 className="text-2xl sm:text-3xl font-bold tracking-tight mb-2" data-testid="text-practica-title">On The Go!</h1>
-        <p className="text-muted-foreground text-sm max-w-md mx-auto" data-testid="text-practica-description">Practica para tu examen con nuestro agente de IA en cualquier momento y lugar. Recibe retroalimentacion en tiempo real.</p>
+        <p className="text-muted-foreground text-sm max-w-md mx-auto" data-testid="text-practica-description">Practica para tu examen con nuestro agente de IA en cualquier momento y lugar. Recibe retroalimentación en tiempo real.</p>
       </div>
       <div className="flex flex-col items-center gap-3 animate-pulse" data-testid="cta-click-below">
         <div className="flex items-center gap-2 text-primary">
           <Mic className="w-4 h-4" />
-          <span className="text-sm font-medium tracking-wide uppercase">Haz click en el boton de abajo</span>
+          <span className="text-sm font-medium tracking-wide uppercase">Haz clic en el botón de abajo</span>
           <Mic className="w-4 h-4" />
         </div>
         <div className="flex flex-col items-center">

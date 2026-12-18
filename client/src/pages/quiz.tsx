@@ -113,7 +113,7 @@ const CARD_GRADIENT_MAP: Record<string, { card: string; icon: string; glow1: str
 };
 
 function CategorySelect() {
-  const { data: categories, isLoading } = useQuery<Category[]>({
+  const { data: categories, isLoading } = useQuery<(Category & { quizCount?: number })[]>({
     queryKey: ["/api/categories"],
   });
 
@@ -121,7 +121,7 @@ function CategorySelect() {
     <div className="h-full">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8">
         <h1 className="text-xl font-semibold tracking-tight mb-1" data-testid="text-quiz-title">Seleccionar quiz</h1>
-        <p className="text-sm text-muted-foreground mb-6" data-testid="text-quiz-subtitle">Elige una categoria para comenzar tu quiz de practica.</p>
+        <p className="text-sm text-muted-foreground mb-6" data-testid="text-quiz-subtitle">Elige una categoría para comenzar tu quiz de práctica.</p>
         {isLoading ? (
           <div className="space-y-3">
             {[1, 2, 3].map((i) => (
@@ -148,7 +148,7 @@ function CategorySelect() {
                       </div>
                       <div className="flex-1 min-w-0">
                         <h3 className="font-bold text-sm" data-testid={`text-quiz-cat-name-${cat.id}`}>{cat.name}</h3>
-                        <p className="text-xs text-muted-foreground mt-0.5">{cat.cardCount} preguntas</p>
+                        <p className="text-xs text-muted-foreground mt-0.5">{cat.quizCount ?? cat.cardCount} preguntas</p>
                       </div>
                       <Button variant="outline" size="sm" data-testid={`button-start-quiz-${cat.id}`}>
                         Iniciar
@@ -176,7 +176,7 @@ function CategorySelect() {
                       </div>
                       <div className="flex-1 min-w-0">
                         <h3 className="font-bold text-sm" data-testid={`text-quiz-cat-name-${cat.id}`}>{cat.name}</h3>
-                        <p className="text-xs text-muted-foreground mt-0.5">{cat.cardCount} preguntas</p>
+                        <p className="text-xs text-muted-foreground mt-0.5">{cat.quizCount ?? cat.cardCount} preguntas</p>
                       </div>
                       <Button size="sm" className="bg-yellow-500 hover:bg-yellow-400 text-black font-semibold border-0" data-testid={`button-start-quiz-${cat.id}`}>
                         Iniciar
@@ -287,7 +287,7 @@ function TopScoreCelebration({
               className="text-2xl font-bold bg-gradient-to-r from-yellow-500 via-amber-500 to-orange-500 bg-clip-text text-transparent"
               data-testid="text-celebration-title"
             >
-              Nuevo Record!
+              ¡Nuevo récord!
             </motion.h2>
 
             <motion.p
@@ -297,7 +297,7 @@ function TopScoreCelebration({
               className="text-muted-foreground text-sm mt-1 mb-2"
               data-testid="text-celebration-subtitle"
             >
-              Tu puntaje esta entre los mejores 3
+              Tu puntaje está entre los mejores 3
             </motion.p>
 
             <motion.div
@@ -364,7 +364,7 @@ function TopScoreCelebration({
               >
                 <div className="flex items-center justify-center gap-2 text-emerald-500">
                   <Check className="w-5 h-5" />
-                  <span className="font-medium" data-testid="text-name-saved">Guardado en el ranking!</span>
+                  <span className="font-medium" data-testid="text-name-saved">¡Guardado en el ranking!</span>
                 </div>
               </motion.div>
             )}
@@ -372,6 +372,16 @@ function TopScoreCelebration({
         </Card>
       </motion.div>
     </motion.div>
+  );
+}
+
+function hasRealOptions(fc: Flashcard) {
+  return (
+    Array.isArray(fc.options) &&
+    fc.options.length >= 2 &&
+    typeof fc.correctIndex === "number" &&
+    fc.correctIndex >= 0 &&
+    fc.correctIndex < fc.options.length
   );
 }
 
@@ -384,6 +394,8 @@ function QuizSession({ categoryId }: { categoryId: string }) {
   const [showCelebration, setShowCelebration] = useState(false);
   const [savedAttemptId, setSavedAttemptId] = useState<number | null>(null);
   const [isTopScore, setIsTopScore] = useState(false);
+  const [sessionLength, setSessionLength] = useState<number | "all" | null>(null);
+  const [sessionSeed, setSessionSeed] = useState(0);
 
   const { data: category } = useQuery<Category>({
     queryKey: ["/api/categories", categoryId],
@@ -411,36 +423,41 @@ function QuizSession({ categoryId }: { categoryId: string }) {
     },
   });
 
+  const quizPool = useMemo(() => {
+    if (!flashcards) return [];
+    const withOptions = flashcards.filter(hasRealOptions);
+    return withOptions.length > 0 ? withOptions : flashcards;
+  }, [flashcards]);
+
   const questions: QuizQuestion[] = useMemo(() => {
-    if (!flashcards || flashcards.length < 1) return [];
-    const shuffled = [...flashcards].sort(() => Math.random() - 0.5);
-    return shuffled.map((fc) => {
-      if (
-        Array.isArray(fc.options) &&
-        fc.options.length >= 2 &&
-        typeof fc.correctIndex === "number" &&
-        fc.correctIndex >= 0 &&
-        fc.correctIndex < fc.options.length
-      ) {
+    if (!quizPool.length || sessionLength === null) return [];
+    const shuffled = [...quizPool].sort(() => Math.random() - 0.5);
+    const selected = sessionLength === "all" ? shuffled : shuffled.slice(0, Math.min(sessionLength, shuffled.length));
+    return selected.map((fc) => {
+      if (hasRealOptions(fc) && fc.options && typeof fc.correctIndex === "number") {
         return {
           flashcard: fc,
           options: fc.options,
           correctIndex: fc.correctIndex,
         };
       }
-      const wrongAnswers = flashcards
+      const shortAnswers = quizPool
         .filter((f) => f.id !== fc.id)
-        .sort(() => Math.random() - 0.5)
-        .slice(0, 3)
-        .map((f) => f.answer);
-      const allOptions = [fc.answer, ...wrongAnswers].sort(() => Math.random() - 0.5);
+        .map((f) => f.hint || f.answer)
+        .filter((text) => text && text.length <= 80);
+      const fallbackPool = shortAnswers.length >= 3
+        ? shortAnswers
+        : quizPool.filter((f) => f.id !== fc.id).map((f) => f.hint || f.answer);
+      const wrongAnswers = [...fallbackPool].sort(() => Math.random() - 0.5).slice(0, 3);
+      const correctText = fc.hint && fc.hint.length <= 80 ? fc.hint : fc.answer;
+      const allOptions = [correctText, ...wrongAnswers].sort(() => Math.random() - 0.5);
       return {
         flashcard: fc,
         options: allOptions,
-        correctIndex: allOptions.indexOf(fc.answer),
+        correctIndex: allOptions.indexOf(correctText),
       };
     });
-  }, [flashcards]);
+  }, [quizPool, sessionLength, sessionSeed]);
 
   const currentQuestion = questions[currentIndex];
   const total = questions.length;
@@ -481,6 +498,7 @@ function QuizSession({ categoryId }: { categoryId: string }) {
     setShowCelebration(false);
     setSavedAttemptId(null);
     setIsTopScore(false);
+    setSessionSeed((n) => n + 1);
   };
 
   if (isLoading) {
@@ -491,7 +509,7 @@ function QuizSession({ categoryId }: { categoryId: string }) {
     );
   }
 
-  if (questions.length === 0) {
+  if (!flashcards || quizPool.length === 0) {
     return (
       <div className="h-full">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 py-6">
@@ -507,6 +525,62 @@ function QuizSession({ categoryId }: { categoryId: string }) {
             <p className="text-muted-foreground text-sm" data-testid="text-quiz-min-cards">Se necesitan al menos 2 tarjetas para crear un quiz.</p>
           </div>
         </div>
+      </div>
+    );
+  }
+
+  if (sessionLength === null) {
+    const lengths = [10, 20, 50].filter((n) => n < quizPool.length);
+    return (
+      <div className="h-full">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8">
+          <div className="flex items-center gap-3 mb-6">
+            <Link href="/quiz">
+              <Button variant="ghost" size="icon" data-testid="button-back-quiz-setup">
+                <ArrowLeft className="w-4 h-4" />
+              </Button>
+            </Link>
+            <div>
+              <h1 className="font-semibold text-base" data-testid="text-quiz-setup-title">{category?.name || "Quiz"}</h1>
+              <p className="text-xs text-muted-foreground" data-testid="text-quiz-setup-count">
+                {quizPool.length} preguntas de opción múltiple disponibles
+              </p>
+            </div>
+          </div>
+          <Card className="p-6">
+            <h2 className="font-semibold text-sm mb-1">Elige la duración del quiz</h2>
+            <p className="text-sm text-muted-foreground mb-4">
+              Puedes practicar un bloque corto o usar el banco completo.
+            </p>
+            <div className="grid grid-cols-2 gap-2">
+              {lengths.map((n) => (
+                <Button
+                  key={n}
+                  variant="outline"
+                  onClick={() => setSessionLength(n)}
+                  data-testid={`button-quiz-length-${n}`}
+                >
+                  {n} preguntas
+                </Button>
+              ))}
+              <Button
+                className={lengths.length % 2 === 0 ? "col-span-2" : ""}
+                onClick={() => setSessionLength("all")}
+                data-testid="button-quiz-length-all"
+              >
+                Todas ({quizPool.length})
+              </Button>
+            </div>
+          </Card>
+        </div>
+      </div>
+    );
+  }
+
+  if (questions.length === 0) {
+    return (
+      <div className="h-full flex items-center justify-center">
+        <Skeleton className="w-80 h-96 rounded-md" />
       </div>
     );
   }
@@ -552,7 +626,7 @@ function QuizSession({ categoryId }: { categoryId: string }) {
                   className="mb-4"
                 >
                   <Badge className="bg-gradient-to-r from-yellow-500 to-amber-500 text-white border-0" data-testid="badge-top-score">
-                    <Crown className="w-3 h-3 mr-1" /> Top 3 Record
+                    <Crown className="w-3 h-3 mr-1" /> Top 3 récord
                   </Badge>
                 </motion.div>
               )}
