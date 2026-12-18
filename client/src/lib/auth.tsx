@@ -6,6 +6,7 @@ type Role = "user" | "admin" | null;
 interface AuthContextType {
   role: Role;
   isLoading: boolean;
+  authDisabled: boolean;
   login: (password: string) => Promise<{ success: boolean; error?: string }>;
   logout: () => Promise<void>;
 }
@@ -13,6 +14,7 @@ interface AuthContextType {
 const AuthContext = createContext<AuthContextType>({
   role: null,
   isLoading: true,
+  authDisabled: false,
   login: async () => ({ success: false }),
   logout: async () => {},
 });
@@ -20,6 +22,7 @@ const AuthContext = createContext<AuthContextType>({
 export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [role, setRole] = useState<Role>(null);
   const [isLoading, setIsLoading] = useState(true);
+  const [authDisabled, setAuthDisabled] = useState(false);
 
   useEffect(() => {
     fetch("/api/auth/me", { credentials: "include" })
@@ -27,7 +30,10 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         if (res.ok) return res.json();
         throw new Error("Not authenticated");
       })
-      .then((data) => setRole(data.role))
+      .then((data) => {
+        setRole(data.role);
+        setAuthDisabled(Boolean(data.authDisabled));
+      })
       .catch(() => setRole(null))
       .finally(() => setIsLoading(false));
   }, []);
@@ -51,7 +57,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   return (
-    <AuthContext.Provider value={{ role, isLoading, login, logout }}>
+    <AuthContext.Provider value={{ role, isLoading, authDisabled, login, logout }}>
       {children}
     </AuthContext.Provider>
   );

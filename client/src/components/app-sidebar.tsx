@@ -27,7 +27,7 @@ const navItems = [
 
 export function AppSidebar() {
   const [location] = useLocation();
-  const { role, logout } = useAuth();
+  const { role, authDisabled, logout } = useAuth();
 
   return (
     <Sidebar>
@@ -91,7 +91,8 @@ export function AppSidebar() {
           <span className="text-xs text-muted-foreground">Tema</span>
           <ThemeToggle />
         </div>
-        <Button
+        {!authDisabled && (
+          <Button
           variant="ghost"
           size="sm"
           className="w-full justify-start text-muted-foreground"
@@ -101,6 +102,7 @@ export function AppSidebar() {
           <LogOut className="w-3.5 h-3.5 mr-2" />
           Cerrar sesion
         </Button>
+        )}
       </SidebarFooter>
     </Sidebar>
   );

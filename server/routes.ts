@@ -4,15 +4,19 @@ import { storage } from "./storage";
 import { insertQuizAttemptSchema, insertKnowledgeBaseResourceSchema } from "@shared/schema";
 import { registerObjectStorageRoutes } from "./replit_integrations/object_storage";
 
+function isAuthDisabled() {
+  return process.env.AUTH_DISABLED !== "false";
+}
+
 function requireAuth(req: Request, res: Response, next: NextFunction) {
-  if (req.session?.role === "user" || req.session?.role === "admin") {
+  if (isAuthDisabled() || req.session?.role === "user" || req.session?.role === "admin") {
     return next();
   }
   return res.status(401).json({ error: "Not authenticated" });
 }
 
 function requireAdmin(req: Request, res: Response, next: NextFunction) {
-  if (req.session?.role === "admin") {
+  if (isAuthDisabled() || req.session?.role === "admin") {
     return next();
   }
   return res.status(403).json({ error: "Admin access required" });
@@ -49,6 +53,9 @@ export async function registerRoutes(
   });
 
   app.get("/api/auth/me", (req, res) => {
+    if (isAuthDisabled()) {
+      return res.json({ role: "admin", authDisabled: true });
+    }
     if (req.session?.role) {
       return res.json({ role: req.session.role });
     }
