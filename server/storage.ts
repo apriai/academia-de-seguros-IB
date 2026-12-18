@@ -15,6 +15,7 @@ export interface IStorage {
   createCategory(cat: InsertCategory): Promise<Category>;
 
   getFlashcardsByCategory(categoryId: number): Promise<Flashcard[]>;
+  getQuizQuestionCounts(): Promise<Record<number, number>>;
   createFlashcard(card: InsertFlashcard): Promise<Flashcard>;
 
   getQuizAttempts(): Promise<QuizAttempt[]>;
@@ -55,6 +56,27 @@ export class DatabaseStorage implements IStorage {
 
   async getFlashcardsByCategory(categoryId: number): Promise<Flashcard[]> {
     return db.select().from(flashcards).where(eq(flashcards.categoryId, categoryId));
+  }
+
+  async getQuizQuestionCounts(): Promise<Record<number, number>> {
+    const cards = await db.select({
+      categoryId: flashcards.categoryId,
+      options: flashcards.options,
+      correctIndex: flashcards.correctIndex,
+    }).from(flashcards);
+    const totals: Record<number, number> = {};
+    const quiz: Record<number, number> = {};
+    for (const card of cards) {
+      totals[card.categoryId] = (totals[card.categoryId] || 0) + 1;
+      if (Array.isArray(card.options) && card.options.length >= 2 && typeof card.correctIndex === "number") {
+        quiz[card.categoryId] = (quiz[card.categoryId] || 0) + 1;
+      }
+    }
+    const counts: Record<number, number> = {};
+    for (const categoryId of Object.keys(totals).map(Number)) {
+      counts[categoryId] = quiz[categoryId] || totals[categoryId];
+    }
+    return counts;
   }
 
   async createFlashcard(card: InsertFlashcard): Promise<Flashcard> {

@@ -16,8 +16,8 @@ const TAG_OPTIONS = [
   { value: "responsabilidad", label: "Responsabilidad" },
   { value: "auto", label: "Auto" },
   { value: "regulaciones", label: "Regulaciones FL" },
-  { value: "etica", label: "Etica" },
-  { value: "examenes", label: "Examenes de practica" },
+  { value: "etica", label: "Ética" },
+  { value: "examenes", label: "Exámenes de práctica" },
   { value: "otros", label: "Otros" },
 ];
 
@@ -79,7 +79,7 @@ export default function DocumentacionPage() {
     <div className="h-full overflow-y-auto">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8">
         <div className="mb-6">
-          <h1 className="text-xl font-semibold tracking-tight mb-1" data-testid="text-docs-title">Documentacion</h1>
+          <h1 className="text-xl font-semibold tracking-tight mb-1" data-testid="text-docs-title">Documentación</h1>
           <p className="text-sm text-muted-foreground" data-testid="text-docs-subtitle">
             Consulta y descarga materiales de estudio para preparar tu examen 2-14.
           </p>
@@ -101,7 +101,7 @@ export default function DocumentacionPage() {
               <SelectValue placeholder="Todas" />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="all" data-testid="option-docs-filter-all">Todas las categorias</SelectItem>
+              <SelectItem value="all" data-testid="option-docs-filter-all">Todas las categorías</SelectItem>
               {TAG_OPTIONS.map((opt) => (
                 <SelectItem key={opt.value} value={opt.value} data-testid={`option-docs-filter-${opt.value}`}>
                   {opt.label}
@@ -122,7 +122,7 @@ export default function DocumentacionPage() {
             <FolderOpen className="w-12 h-12 text-muted-foreground/30 mx-auto mb-3" />
             <p className="text-muted-foreground text-sm" data-testid="text-docs-empty">
               {resources?.length === 0
-                ? "Aun no hay documentos disponibles."
+                ? "Aún no hay documentos disponibles."
                 : "No se encontraron documentos con ese filtro."}
             </p>
           </Card>
