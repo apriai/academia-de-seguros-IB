@@ -9,10 +9,11 @@ import re
 import unicodedata
 from pathlib import Path
 
-ROOT = Path("/workspace")
+ROOT = Path(__file__).resolve().parents[1]
 SEED_PATH = ROOT / "server" / "seed-data.ts"
 UPLOADS = Path("/home/ubuntu/.cursor/projects/workspace/uploads")
 REVIEW_PATH = Path("/tmp/academia/explanation-review.json")
+EG_EXPLANATIONS_PATH = Path(__file__).resolve().parent / "eg-explanations.json"
 
 SOURCE_FILES = [
     (UPLOADS / "01_guias_cap1_a_cap3_e1df.txt", "Guías Cap. 1–3"),
@@ -667,13 +668,27 @@ def auto_explanation(card: dict, passages: list[dict]) -> dict | None:
     return {"explanation": explanation, "score": best_score, "source": best["label"], "snippet": snippet}
 
 
+def load_eg_explanations() -> dict[str, str]:
+    if not EG_EXPLANATIONS_PATH.exists():
+        return {}
+    data = json.loads(EG_EXPLANATIONS_PATH.read_text(encoding="utf-8"))
+    return {q: e for q, e in data.items() if isinstance(q, str) and isinstance(e, str) and e.strip()}
+
+
 def add_source_explanations(cards: list[dict], passages: list[dict]) -> tuple[int, list]:
     added = 0
     review = []
+    stored = load_eg_explanations()
     for card in cards:
         if card.get("explanation"):
             continue
         if card.get("categoryName") != "Examen General":
+            continue
+        stored_expl = stored.get(card["question"])
+        if stored_expl:
+            card["explanation"] = stored_expl
+            added += 1
+            review.append({"q": card["question"], "a": card["answer"], "e": stored_expl, "kind": "stored"})
             continue
         curated = curated_explanation(card) or approved_explanation(card)
         if curated:
@@ -686,7 +701,7 @@ def add_source_explanations(cards: list[dict], passages: list[dict]) -> tuple[in
 
 def main() -> None:
     src = SEED_PATH.read_text(encoding="utf-8")
-    src = src.replace("export const CONTENT_VERSION = 'v2-2026-12-17';", "export const CONTENT_VERSION = 'v3-2026-12-18';")
+    src = src.replace("export const CONTENT_VERSION = 'v3-2026-12-18';", "export const CONTENT_VERSION = 'v4-2026-12-19';")
 
     cat_start, cat_end, categories = extract_json_array(src, "export const SEED_CATEGORIES")
     doc_start, doc_end, documents = extract_json_array(src, "export const SEED_DOCUMENTS")
