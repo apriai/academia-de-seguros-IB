@@ -1,5 +1,5 @@
 // Auto-generated from official Florida 2-14 study guides and exam banks
-export const CONTENT_VERSION = 'v3-2026-12-18';
+export const CONTENT_VERSION = 'v4-2026-12-19';
 
 export interface SeedCategory {
   name: string;
@@ -3137,7 +3137,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Mancomunada y de superviviente"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La opción mancomunada y de superviviente cubre a dos personas y sigue pagando mientras viva al menos una. Al morir el primero, el pago puede reducirse, como de $250 a $125.50, y termina al morir el sobreviviente.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3227,7 +3227,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Vida directa"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La anualidad de vida directa, o pura, paga el ingreso mensual más alto porque no garantiza pagos después de la muerte del censualista. Las opciones con período cierto, sobreviviente o reembolso reducen el pago mensual a cambio de esa garantía.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3242,7 +3242,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Partes competentes."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Los cuatro elementos de un contrato legal son oferta y aceptación, consideración, partes competentes y propósito legal. Las condiciones son un aspecto del contrato de seguro, no uno de esos cuatro elementos.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3257,7 +3257,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "30 días"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "En Florida la aseguradora puede diferir el pago de un préstamo de póliza hasta 6 meses, salvo que el préstamo sea para pagar una prima pendiente. El interés máximo del préstamo es 10%.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3272,7 +3272,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Una copia de la aplicación original para seguro."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La disposición de contrato completo exige que la póliza incluya una copia de la solicitud original. Así el contrato queda formado por la póliza, la solicitud y los anexos, sin acuerdos externos.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3287,7 +3287,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Los valores de efectivo se pueden pedir prestados en cualquier momento."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La liquidez de una póliza de vida permanente significa que el dueño puede usar el valor en efectivo, por ejemplo mediante un préstamo, cuando lo necesite. Ese valor pertenece al dueño aunque la póliza caduque o se entregue.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3302,7 +3302,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Es normalmente el seguro de término nivelado."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "El anexo de término de cónyuge añade cobertura temporal sobre la vida del cónyuge y, por lo general, se emite como seguro de término nivelado. No reduce el beneficio por muerte de la póliza base.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3317,7 +3317,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Un acuerdo de compra y venta"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Un acuerdo de compra y venta establece quién puede comprar la participación de un socio fallecido y por qué cantidad. Suele financiarse con una póliza de seguro de vida sobre cada socio.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3332,7 +3332,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Cada niño cubierto debe presentar prueba de asegurabilidad."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El anexo de niños es cobertura de término sobre los hijos y suele poder convertirse en seguro permanente al llegar a la edad máxima de cobertura, sin una nueva prueba de asegurabilidad por cada niño. No es seguro permanente desde el inicio.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3347,7 +3347,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Caducidad automática de póliza."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Si el asegurado declara mal su edad, la póliza no se cancela. La aseguradora ajusta el beneficio por muerte a lo que las primas pagadas habrían comprado con la edad correcta.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3362,7 +3362,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Opción de solo interés"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Con la opción de solo interés, la aseguradora retiene el capital y paga a la esposa únicamente los intereses. El principal puede entregarse después a los hijos cuando alcancen la edad prevista.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3377,7 +3377,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "65"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "La vida entera madura a los 100 años: en esa edad el valor en efectivo iguala el valor suscrito y el dueño puede recibirlo. Por eso se dice que la cobertura permanente llega hasta los 100 años.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3392,7 +3392,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Opción de pago de prima"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La opción de pago o reducción de prima usa el dividendo para cubrir parte de la prima siguiente. El dividendo en efectivo se cobra aparte; la acumulación y la adición pagada no reducen la prima de inmediato.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3407,7 +3407,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Acepta contribuciones después de impuestos."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Un plan calificado es el que reconoce el IRS y regula ERISA: las aportaciones pueden ser deducibles, el dinero crece con impuestos diferidos y los retiros tributan. Un plan no calificado no tiene esas ventajas fiscales plenas.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3422,7 +3422,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Permitirles a los clientes a tener acceso a informes de antecedente crediticio y privado."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "La Ley Gramm-Leach-Bliley protege la privacidad de la información financiera personal del consumidor, incluida la que una institución financiera conserva. No es la ley que cubre aseguradoras insolventes; eso corresponde a FLAHIGA.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3437,7 +3437,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Una póliza de vida universal"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "La anualidad es el contrato que convierte el dinero en ingresos por un plazo o de por vida y protege contra el riesgo de sobrevivir a los propios ahorros. El seguro de vida, en cambio, protege sobre todo contra la muerte prematura.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3452,7 +3452,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Opción de liquidación."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Usar el beneficio por muerte o el valor de rescate para comprar una anualidad inmediata es una forma de liquidar el producto de la póliza. Por eso se considera una opción de liquidación, no de no caducidad.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3467,7 +3467,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Pagará los beneficios de la póliza con un límite ya establecido."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "El recibo condicional da cobertura temporal si se pagó la prima con la solicitud. Si el solicitante muere antes de la emisión, la compañía paga solo si, con la información disponible, el riesgo habría calificado para la póliza.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3482,7 +3482,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Cuando la solicitud está incompleta"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Una mala declaración se considera fraude cuando es intencional y material, es decir, cuando se hace a sabiendas y habría cambiado la decisión de la aseguradora. Un error involuntario no es fraude, aunque pueda ser una mala declaración material.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3497,7 +3497,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El beneficio por muerte puede aumentar o disminuir durante el período de la póliza."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "En la vida entera el dueño puede pedir préstamos usando el valor en efectivo como garantía. El monto nominal, la prima y el valor en efectivo están garantizados, y el beneficio por muerte no sube ni baja durante la póliza.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3512,7 +3512,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Segundo en morir"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "La vida mancomunada, o conjunta, cubre dos vidas y paga el beneficio al fallecer el primero de los asegurados. La de último sobreviviente, o segundo en morir, paga cuando fallece el último.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3527,7 +3527,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Anualidad diferida"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "La anualidad variable invierte en una cuenta separada y el dueño asume el riesgo, por eso exige licencia de seguros y licencia de valores. La fija y la indexada no requieren licencia de valores.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3542,7 +3542,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "55"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "En una IRA tradicional, retirar antes de los 59 1/2 años se considera distribución anticipada: tributa como ingreso ordinario y, salvo excepciones, tiene una penalidad del 10%.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3557,7 +3557,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Cotejar para asegurarse que todas las preguntas han sido contestadas."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El productor debe revisar que la solicitud esté completa, explicar cualquier recibo y no alterar las respuestas. Si hay un error, no lo corrige con sus iniciales: se tacha, se corrige y el cliente pone las suyas.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3587,7 +3587,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Disposición de omisión de prima."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "La disposición de reinstalación permite reactivar una póliza caducada si se actúa dentro del plazo, se pagan las primas vencidas con intereses y se presenta prueba de asegurabilidad. En Florida ese plazo es de 2 años.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3602,7 +3602,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Errores comunes."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Una mala declaración material es una declaración falsa que, de conocerse, habría cambiado la decisión de suscripción, aunque se haya hecho sin intención. Si además es intencional, puede constituir fraude.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3617,7 +3617,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Hasta que el empleado notifique al proveedor de seguros grupales que se emite la póliza de conversión de cobertura."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Cuando termina la cobertura de grupo, el empleado dispone de 31 días para convertirla en una póliza individual sin prueba de asegurabilidad. Durante ese plazo de conversión la cobertura continúa.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3632,7 +3632,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Si un partido hace una condición, el otro partido puede presentar una contraoferta."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Un contrato unilateral es aquel en el que solo una parte hace una promesa legalmente exigible. En el seguro, solo la aseguradora está obligada a pagar si se cumplen las condiciones; el asegurado puede dejar de pagar.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3647,7 +3647,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Es una opción de la contingencia de la vida."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "El período fijo paga durante un plazo señalado y no es una opción de contingencia de vida: no garantiza pagos de por vida. El asegurador calcula la cantidad de cada pago según el capital y el plazo elegido.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3662,7 +3662,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "La cantidad de cubierta se determina de acuerdo a las reglas no discriminatorias."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "En el seguro de grupo la prima se calcula con la edad promedio del grupo y la proporción de hombres y mujeres, no con la edad, el sexo y la ocupación de cada certificado. Cada participante recibe un certificado, no una póliza individual.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3677,7 +3677,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Los aseguradores no están obligados a dar a los clientes una copia del informe."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "La FCRA limita quién puede recibir un informe del consumidor; no se envía a cualquiera que lo pida. El consumidor debe ser notificado si hay una acción adversa y la ley aplica a informes usados para seguro, crédito y empleo.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3692,7 +3692,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Cuando el asegurador recibe una solicitud"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "En el seguro, la oferta es la solicitud y la aceptación ocurre cuando el suscriptor de la aseguradora aprueba la cobertura. Recibir la solicitud o entregar la póliza no es, por sí solo, la aceptación.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3722,7 +3722,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Los informes investigadores del consumidor se pueden utilizar para obtener la información sobre el carácter y reputación del aspirante."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Si niegan una póliza por un informe del consumidor, el solicitante tiene derecho a conocer la fuente del informe. La FCRA exige trato justo y protege contra información inexacta; los informes investigativos pueden cubrir carácter y reputación.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3737,7 +3737,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Es una organización sin fines de lucro que mantiene la información de asegurabilidad de los solicitantes para el seguro de vida y salud."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "El MIB es una organización sin fines de lucro que mantiene información de asegurabilidad de solicitantes de seguro de vida y salud, para ayudar a detectar omisiones. No es una agencia del gobierno ni el fondo de garantía.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3752,7 +3752,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Prima objetiva"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "En la vida universal, la prima objetiva es la prima recomendada para mantener la póliza vigente. Si el valor en efectivo no alcanza para cubrir el costo del seguro, la póliza puede caducar.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3767,7 +3767,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Los hábitos del aspirante."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Un informe del consumidor puede incluir crédito, seguros anteriores, hábitos y carácter. La genealogía del solicitante no forma parte de esa información de suscripción.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3782,7 +3782,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El rendimiento de la cartera de la póliza"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "En la vida variable el valor en efectivo depende del rendimiento de la cartera en la cuenta separada. No está garantizado por la cuenta general ni por el modo de prima.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3797,7 +3797,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Una cuenta de ingresos."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Los productos variables deben mantener sus activos en una cuenta separada, independiente de la cuenta general. El dueño asume el riesgo de inversión y se requiere licencia de valores.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3812,7 +3812,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Requiere la prueba de la asegurabilidad en cada renovación."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El término anual renovable es un término nivelado que se renueva cada año sin prueba de asegurabilidad, pero la prima sube con la edad alcanzada. El beneficio por muerte no aumenta cada año.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3827,7 +3827,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Fija nivelada"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La vida entera variable conserva la prima fija y nivelada de la vida entera. Lo variable es el valor en efectivo y el posible aumento del beneficio, no la forma de pagar la prima.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3842,7 +3842,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "50"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "En Florida, un grupo de deudores puede asegurarse solo si recibe al menos 100 nuevos participantes al año, o se espera razonablemente que los reciba en el primer año de la póliza.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3872,7 +3872,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Licencia de entidad de negocios"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Para tramitar seguros en un estado, la aseguradora necesita un certificado de autoridad. En Florida lo emite la Oficina de Regulación de Seguros; sin él, la compañía no está autorizada.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3887,7 +3887,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El deber de basar todas las transacciones en el principio de la Buena Fe"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El deber fiduciario nace de la confianza: el productor recibe las primas como fondos en fideicomiso y debe entregarlas a la aseguradora. Mezclarlas con dinero personal viola esa responsabilidad.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3902,7 +3902,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Devolver parte de la prima al asegurado como agradecimiento por la compra del seguro."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El descuento, o rebating, es dar un incentivo que no está especificado en la póliza, como devolver parte de la prima o regalar tarjetas a cambio de la compra. Un descuento por póliza múltiple previsto en la tarifa no es rebating.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3917,7 +3917,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Que se promueve."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Ninguna aseguradora puede usar la Asociación de Garantía, en Florida la FLAHIGA, como argumento de venta o publicidad. Mencionarlo en un anuncio está prohibido.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3932,7 +3932,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "6%"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "En Florida el período de gracia es de 30 días y la compañía puede cobrar mora de hasta 8% anual por los días transcurridos antes del pago. El 10% es el máximo del préstamo de póliza, no de la mora.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3947,7 +3947,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Legal"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Un asegurador autorizado también se llama admitido: tiene certificado de autoridad y puede vender legalmente en el estado. No autorizado, no aprobado o no admitido significa que no tiene ese certificado.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3962,7 +3962,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Generalmente se la entrega a los solicitantes antes de que acepten la prima inicial."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El resumen de la póliza incluye el nombre genérico de la póliza y de cada anexo, y la fecha en que se prepara. No debe combinarse con una presentación de venta; es un documento aparte de la Guía del Comprador.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3977,7 +3977,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El Código de Ética de la Asociación de Seguros"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Si el cliente va a cambiar una póliza existente por otra, aplica la Ley de Reemplazo de Florida. Esa norma exige avisos y comparaciones para proteger al dueño antes del cambio.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -3992,7 +3992,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "70 años de edad"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "En Florida, las reglas de pertinencia de anualidades protegen de forma especial al consumidor de 65 años o más, considerado de edad avanzada. A esa edad también aplica el tope de 10% en el cargo de rescate.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4022,7 +4022,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "$10,000"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Si el seguro de vida de grupo supera $50,000, el costo del exceso se considera ingreso tributable para el empleado. Hasta $50,000, el costo de la cobertura no se suma a su ingreso.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4037,7 +4037,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Provisión de beneficio acelerado"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "La provisión de derroche, o spendthrift, impide que el beneficiario cambie la forma de pago, ceda o adelante los pagos a plazos. Así el beneficio llega según lo pactado y queda protegido frente a acreedores.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4052,7 +4052,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Legal, a condición de que la información puede ser verificada"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Publicar folletos que presentan a la competencia como inestable para intimidar o restringir el comercio es ilegal en cualquier circunstancia. No se vuelve lícito porque la información se pueda verificar.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4067,7 +4067,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Ley de números grandes"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "La discriminación injusta ocurre cuando personas de la misma clase de riesgo y edad pagan tarifas distintas por un factor que no justifica la diferencia. Edad, salud y ocupación sí pueden influir en la prima.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4082,7 +4082,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Negocio controlado."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Cobrar más a uno de dos gemelos solo porque está en mejor posición financiera, sin diferencia de riesgo, es discriminación. La selección adversa es otra cosa: es la tendencia de los peores riesgos a buscar más seguro.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4097,7 +4097,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Regla de Reemplazo"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Si una póliza vieja se entrega, se cancela o se usa para financiar una nueva, hay reemplazo y aplica la regla de reemplazo. El agente debe entregar el aviso correspondiente y listar las pólizas afectadas.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4112,7 +4112,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Certificado de autoridad"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Para tramitar seguros legalmente en Florida, la aseguradora debe obtener un certificado de autoridad de la OIR. Ese certificado es la licencia de la compañía, distinta de la licencia del agente.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4142,7 +4142,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Ocultación."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La ocultación es callar a sabiendas un hecho material que ayudaría a la aseguradora a decidir sobre la cobertura. No es lo mismo que una mala representación, que consiste en afirmar algo falso.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4157,7 +4157,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "$25,000"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "En Florida, la multa máxima por cada violación intencional de las normas sobre métodos desleales y prácticas engañosas es de $100,000. Las violaciones no intencionales tienen un tope menor, de $12,500.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4172,7 +4172,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Al asegurado cuya póliza está siendo sustituida"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "El anuncio o destinatario secundario protege al asegurado de 64 años o más: puede designar a otra persona para que reciba copia de avisos de falta de pago o caducidad. Esa persona no adquiere derechos sobre la póliza.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4187,7 +4187,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "4 años."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "La aseguradora reemplazante debe conservar copias del aviso de reemplazo y de las comunicaciones escritas durante al menos 3 años. Ese es el plazo de archivo de reemplazo en Florida.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4202,7 +4202,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "$500"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Si el agente no notifica al Departamento un cambio de nombre o dirección, la multa máxima por la primera infracción es de $250. Si reincide, la multa mínima es de $500.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4217,7 +4217,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Todas las leyes y regulaciones de seguros"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "El agente debe conocer todas las leyes y regulaciones de seguros aplicables; la ignorancia no lo exime. El código de ética, la ley de reemplazo y la de solicitación forman parte de ese conjunto, pero no lo agotan.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4232,7 +4232,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "7"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "En Florida el período de mirada gratis de una póliza nueva es de 14 días desde la entrega. Si el asegurado devuelve la póliza en ese plazo, recibe el reembolso total de la prima.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4247,7 +4247,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Comisionado adjunto"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "En Florida, el Director Financiero y la OIR revisan los libros y registros de las aseguradoras al menos cada 5 años, y el costo de esa revisión lo paga la aseguradora.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4262,7 +4262,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Los productores y los aseguradores"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Las dos partes del contrato de seguro son el asegurador y el dueño de la póliza. El productor representa al asegurador, pero no es parte del contrato.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4277,7 +4277,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Pasar una verificación de antecedentes criminales."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Para la licencia de agente en Florida se exige ser mayor de 18 años, residente, competente y confiable, y pasar la verificación de antecedentes. No se exige un diploma de escuela secundaria.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4292,7 +4292,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Delito grave de segundo grado."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Apropiarse de primas es un delito graduado por el monto. Entre $20,000 y menos de $100,000, como $50,000, es delito grave de segundo grado; $100,000 o más es de primer grado.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4307,7 +4307,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "18"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "En Florida, una persona de 15 años o más puede contratar un seguro de vida o una anualidad sobre su propia vida. Para obtener la licencia de agente se requieren 18 años.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4322,7 +4322,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Práctica desleal de liquidación de reclamaciones"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "No reconocer un reclamo a tiempo, como ignorar durante meses una prueba de pérdida presentada a los 10 días, es una práctica desleal de liquidación de reclamaciones. La aseguradora debe reconocer el reclamo dentro de 30 días.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4337,7 +4337,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Cuando el asegurado firma la póliza"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "El período de mirada gratis comienza cuando se entrega la póliza al asegurado, no cuando se emite ni cuando se firma. En Florida dura 14 días para pólizas nuevas.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4352,7 +4352,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Valores de no caducidad"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Los valores de no caducidad garantizan que el dueño no pierde el valor en efectivo si deja de pagar: puede tomarlo en efectivo, como seguro saldado reducido o como término extendido.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4367,7 +4367,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Si el empleado se inscribe dentro de un cierto período de tiempo"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Si el empleado se inscribe durante el período de elegibilidad o inscripción abierta, por lo general no necesita prueba de asegurabilidad. Fuera de ese plazo, la aseguradora puede pedirla para reducir la selección adversa.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4382,7 +4382,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Es el período durante el cual los pagos de la anualidad ganan interés."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El período de acumulación es cuando el dueño aporta y el dinero crece con intereses; ocurre precisamente en la anualidad diferida. Decir que no ocurre en una diferida es falso.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4397,7 +4397,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El censualista puede seleccionar la cantidad de cada pago."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "En la cantidad fija, el censualista elige el monto de cada pago y el plazo dura hasta agotar los fondos, según el valor de la cuenta y las ganancias futuras. Los pagos no se detienen solo porque el censualista muera: el resto pasa al beneficiario.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4412,7 +4412,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Las primas de la póliza se mantendrán niveladas durante 20 años."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "El término nivelado no acumula valor en efectivo. A los 20 años la póliza vence, la prima se mantuvo nivelada y el beneficiario cobra $100,000 solo si la muerte ocurre durante el plazo.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4427,7 +4427,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Vida ajustable"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "La vida entera sensible a intereses también se llama vida de asunción actual. La aseguradora puede ajustar la prima según inversiones, gastos y mortalidad; esa es su rasgo distintivo.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4442,7 +4442,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Aumentará porque el asegurado será 5 años mayor que cuando la compró originalmente."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Al renovar un término nivelado de 5 años, la prima del nuevo período se basa en la edad alcanzada, por eso aumenta. La renovación no exige prueba de asegurabilidad, pero el precio sí cambia con la edad.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4457,7 +4457,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Vida entera."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "En la vida universal, la protección por muerte se estructura como término renovable anualmente y el resto de la prima alimenta el valor en efectivo. La prima es flexible, no fija.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4472,7 +4472,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El beneficio de muerte"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "En una anualidad fija, lo fijo es la tasa de interés garantizada y la forma de los pagos. El beneficio por muerte de la anualidad no es lo que define el término fijo.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4487,7 +4487,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Decreciente"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "El término con devolución de prima se escribe como cobertura en aumento porque el beneficio crece para incluir las primas que se devolverían. Si el asegurado sobrevive al plazo, se reembolsan las primas pagadas.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4502,7 +4502,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Inmediata o diferida"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Una anualidad se financia con una suma total o prima única, o con pagos periódicos. Inmediata o diferida describe cuándo empiezan los pagos, no cómo se financia el contrato.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4517,7 +4517,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Beneficio por muerte"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "En el término nivelado, lo nivelado es el beneficio por muerte durante todo el plazo. La prima también suele mantenerse fija, pero la palabra nivelado se refiere a la cantidad suscrita.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4532,7 +4532,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El beneficio de muerte puede ser aumentado solamente cambiando la póliza existente por una nueva."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "En una póliza de vida ajustable, aumentar el beneficio por muerte exige evidencia de asegurabilidad, porque el riesgo de la aseguradora crece. Bajar la cobertura no requiere esa prueba.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4547,7 +4547,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Vida variable"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "La vida universal permite omitir o variar primas mientras el valor en efectivo alcance para cubrir el costo del seguro. Si el valor no alcanza, la póliza puede caducar.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4562,7 +4562,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Reembolso de plazos"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "En el período fijo, el censualista elige el plazo y la aseguradora calcula cuánto será cada pago para liquidar el capital y los intereses en ese tiempo. En la cantidad fija ocurre lo contrario: se fija el pago y varía el plazo.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4577,7 +4577,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Término nivelado"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "El término nivelado es seguro temporal, no vida entera. Prima única, pago limitado y vida entera de prima nivelada sí son formas de vida entera.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4592,7 +4592,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "A la conversión, la prima de la póliza permanente estará basada en la edad alcanzada."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Al convertir un término, el beneficio de la póliza permanente no se reduce a la mitad. No se pide evidencia de asegurabilidad y la prima nueva se basa en la edad alcanzada o, según la póliza, en la edad original.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4607,7 +4607,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Vida ajustable."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Si los valores en efectivo pueden cambiar según inversiones y gastos, se trata de vida entera sensible a intereses, o de asunción actual. La prima no es completamente fija.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4622,7 +4622,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Impuestos sobre retiros de fondos."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Tanto los planes calificados como los no calificados acumulan con impuestos diferidos. Lo que cambia es el tratamiento de las aportaciones, la aprobación del IRS y, en muchos casos, la forma de gravar los retiros.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4637,7 +4637,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Vida con un período cierto de 10 años"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "La vida directa paga el ingreso mensual más alto porque los pagos terminan al morir el censualista y no hay garantía para un beneficiario. Cualquier garantía adicional reduce el pago mensual.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4652,7 +4652,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Antes de aceptar una prima inicial."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Si la póliza concede un período de mirada gratis de al menos 10 días con reembolso total, la Guía del Comprador puede entregarse junto con la póliza. El cliente todavía puede revisarla y devolverla.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4667,7 +4667,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "La exesposa del asegurado difunto"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Un hijo menor de edad no puede recibir directamente el beneficio por muerte; hace falta un tutor o un arreglo legal. El cónyuge, un socio o la excónyuge sí pueden ser beneficiarios y cobrar.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4682,7 +4682,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Ocultación"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Una garantía es una declaración que debe ser absolutamente verdadera; si es falsa, puede anular el contrato. Las respuestas de la solicitud de vida son representaciones, que se creen verdaderas según el leal saber del solicitante.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4697,7 +4697,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Término creciente"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "La vida universal permite retiros o entregas parciales del valor en efectivo. El retiro es definitivo, reduce el beneficio por muerte y puede tributar si supera las primas pagadas.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4712,7 +4712,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El plan es un método legal de acumular dinero para necesidades de jubilación."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "En un plan no calificado, el empleador no deduce las aportaciones como en un plan calificado. El plan no tiene aprobación fiscal plena del IRS y puede diseñarse de forma selectiva.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4727,7 +4727,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Debe ser informado de la fuente del informe."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Si niegan el seguro por un informe del consumidor, la FCRA exige informar al solicitante de la fuente del informe. Así puede pedir la corrección de datos inexactos.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4742,7 +4742,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Derecho de propiedad"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "El derecho de propiedad permite al dueño cambiar beneficiarios, elegir opciones de liquidación y ceder la póliza. Esos derechos pertenecen al dueño, no al beneficiario.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4757,7 +4757,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Las imágenes que acompañan a la póliza."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Una ilustración presenta los elementos no garantizados de la póliza, como valores proyectados. No es la descripción de las garantías ni un adorno gráfico.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4772,7 +4772,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Sujetos a pagar impuestos de ingresos por el Gobierno Federal."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El beneficio por muerte pagado a un beneficiario está, por regla general, libre del impuesto federal sobre la renta, cualquiera que sea el monto. Los intereses que genere después sí pueden tributar.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4787,7 +4787,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Disminuyente"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "La vida universal y la vida universal variable tienen prima flexible: el dueño puede ajustar cuánto paga, dentro de los límites de la póliza. La vida entera y la vida entera variable usan prima fija.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4802,7 +4802,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Los beneficio por muerte recibidas por los beneficiarios del empleado están sujetos a impuestos."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Las primas que el empleador paga por el seguro de vida de grupo de sus empleados son un gasto empresarial deducible. El beneficio por muerte que recibe el beneficiario del empleado, por regla general, no tributa.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4817,7 +4817,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Solicitar negocios que califiquen dentro de los reglamentos del asegurador."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "El agente de campo no emite la póliza: eso lo hace la aseguradora. Sí debe solicitar negocios dentro de las reglas de suscripción, obtener las firmas y ayudar a prevenir la selección adversa.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4832,7 +4832,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El dueño de la póliza"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Los derechos de propiedad pertenecen al dueño de la póliza, aunque el asegurado y el beneficiario sean otras personas. El dueño nombra beneficiarios, pide préstamos y puede ceder la póliza.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4847,7 +4847,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Informe de inspección"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Las causas de muerte de parientes forman parte de la información médica de la solicitud, que es la Parte II. La Parte I es general y la Parte III es el informe del agente.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4862,7 +4862,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Una transferencia de algunos de los derechos de la propiedad en una póliza."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "La cesión absoluta transfiere de forma permanente todos los derechos de propiedad de la póliza a un nuevo dueño. La cesión colateral solo transfiere algunos derechos, como garantía de un préstamo.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4877,7 +4877,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Opción pagada"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La opción de póliza pagada usa los dividendos para saldar la póliza antes de lo previsto, de modo que deje de exigirse el pago de primas. Reducir la prima o comprar término de un año no deja la póliza totalmente pagada.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4892,7 +4892,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Dentro de los 90 días del descubrimiento inicial"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Bajo la Ley Patriota, el informe de actividad sospechosa debe presentarse dentro de los 30 días del descubrimiento inicial. El umbral del reporte es una actividad sospechosa de $5,000 o más.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4907,7 +4907,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Mantener una cuenta que asegure que el dueño de una compañía permanezca solvente"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El seguro de persona clave protege a la empresa de la pérdida financiera si muere un empleado clave. La empresa es dueña, beneficiaria y pagadora; el dinero puede cubrir reemplazo, capacitación o deudas.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4922,7 +4922,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "La cantidad de primas pagadas con la solicitud"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "La consideración es el intercambio de valor: el asegurado paga la prima y da sus declaraciones, y la aseguradora promete pagar las pérdidas cubiertas. Entregar la solicitud en blanco no es la consideración.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4952,7 +4952,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Ofrece la cantidad más alta de protección del seguro."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "El término extendido usa el valor en efectivo para comprar seguro a término por el mismo monto nominal, durante el tiempo que ese valor alcance. Por eso ofrece la protección más alta entre las opciones de no caducidad, aunque sea temporal.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -4967,7 +4967,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Pagados a una tasa fija cada año."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Los dividendos de una póliza participante se tratan como devolución de prima no usada, por eso no tributan. No están garantizados; solo tributan los intereses que esos dividendos generen si se acumulan.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5012,7 +5012,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Los participantes en un plan del seguro colectivo reciben certificados del seguro."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "En el seguro de grupo cada participante recibe un certificado, no una póliza. El patrocinador es el dueño de la póliza maestra, y grupos como los sindicatos pueden ser elegibles.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5027,7 +5027,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El interés no es tributable ya que permanece dentro de la póliza de seguro."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Con la acumulación de interés, la compañía retiene el dividendo y le acredita intereses a la tasa de la póliza; el dueño puede retirar lo acumulado. Esos intereses sí son tributables, aunque el dividendo en sí no lo sea.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5072,7 +5072,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Unilaterales."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Un contrato de adhesión lo prepara una sola parte y la otra solo puede aceptarlo o rechazarlo. En el seguro, la aseguradora redacta el contrato y cualquier ambigüedad se interpreta a favor del asegurado.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5087,7 +5087,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Vida entera con pago limitado"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Si la póliza paga solo si la muerte ocurre durante un plazo de 20 años y nada después, es término nivelado. La vida entera de pago limitado sigue cubriendo después de terminar los pagos, hasta los 100 años.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5102,7 +5102,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Término decreciente"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "El anexo de devolución de prima paga el beneficio por muerte y, además, devuelve las primas pagadas. Por eso el beneficiario recibe la cantidad suscrita más esas primas.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5117,7 +5117,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Del plan original al administrador original"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "En una transferencia directa, el dinero pasa de un administrador a otro administrador, sin pasar por las manos del participante. No hay retención del 20% ni riesgo de perder el plazo de 60 días.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5132,7 +5132,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Seguro"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "El seguro es el mecanismo por el cual una persona transfiere el riesgo de pérdida a un grupo más grande. Cada asegurado paga una prima y el fondo común cubre a quien sufre la pérdida.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5147,7 +5147,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Interés asegurable y consentimiento"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Para que un contrato de seguro tenga propósito legal deben existir interés asegurable y consentimiento. El interés asegurable es la posibilidad de pérdida financiera, y el consentimiento debe ser válido.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5162,7 +5162,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "$100,000"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La vida mancomunada paga el beneficio completo al morir el primero de los asegurados. Si la póliza es de $100,000, la esposa recibe $100,000 cuando él fallece.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5177,7 +5177,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Aleatorio"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "El contrato aleatorio implica un intercambio desigual: el asegurado paga una prima pequeña y la compañía asume un riesgo mucho mayor. Si no ocurre la pérdida, la compañía puede no pagar nada.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5222,7 +5222,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Un riesgo estándar"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El riesgo subestándar, o clasificado, es de mayor riesgo y paga la prima más alta. El preferido paga menos y el estándar paga la prima promedio.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5252,7 +5252,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Nivelada o flexible"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Las primas pueden ser niveladas, como en la vida entera y el término nivelado, o flexibles, como en la vida universal. Renovable y convertible describen opciones de la póliza, no el tipo de prima.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5267,7 +5267,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Disminuyente"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Según lo que ocurre con el valor suscrito, el término puede ser nivelado, creciente o disminuyente. Renovable describe el derecho a continuar la cobertura, no el comportamiento del monto.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5282,7 +5282,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Los dueños de pólizas no tienen la autoridad de ejercer las opciones de no caducidad."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Las opciones de no caducidad son disposiciones obligatorias: la ley estatal exige incluirlas en las pólizas con valor en efectivo. El dueño puede elegir entre rescate, saldado reducido y término extendido.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5297,7 +5297,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Son sujetas a requerimientos de adquisición de derechos."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Las aportaciones del empleador a un plan calificado están sujetas a adquisición de derechos, o vesting. El plan no puede discriminar a favor de empleados altamente pagados y las aportaciones no se hacen después de impuestos.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5312,7 +5312,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El beneficiario recibirá los dos tercios del beneficio total, con un tercio final pagadero cuando el primer beneficiario muera."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "En la renta conjunta y de supervivencia de dos tercios, al morir uno de los dos el sobreviviente sigue recibiendo dos tercios del pago que se hacía cuando ambos vivían. El ingreso continúa de por vida para el sobreviviente.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5327,7 +5327,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "La póliza terminará cuando el valor en efectivo se reduce a nada."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Si el préstamo automático de prima se usa una y otra vez, el valor en efectivo se va agotando. Cuando ese valor llega a cero, la póliza termina.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5342,7 +5342,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Término extendido"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El préstamo automático de prima evita una caducidad no intencional: si la prima no se paga al terminar el período de gracia, la aseguradora toma un préstamo del valor en efectivo para cubrirla, si hay valor suficiente.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5357,7 +5357,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Vida ajustable"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "La vida directa, u ordinaria, es el contrato tradicional de prima nivelada: la prima y el beneficio se mantienen fijos de por vida. La universal y la ajustable permiten cambiar la prima o la cobertura.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5372,7 +5372,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Si el padre se incapacita por más de 6 meses"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "El beneficio del pagador se activa si quien paga la póliza del menor muere o queda incapacitado. La espera habitual de la incapacidad es de 6 meses; si el padre se incapacita por más de ese tiempo, la aseguradora asume las primas.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5387,7 +5387,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Un prestamista."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "El asegurado de grupo puede ceder sus derechos a un beneficiario, un familiar o un prestamista. No puede cederlos al titular de la póliza, que ya es el dueño del contrato maestro.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5402,7 +5402,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Hacer comparaciones entre diferentes pólizas"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Comparar pólizas de forma honesta no es mala representación. Sí lo es exagerar beneficios, decir que la póliza es una acción o afirmar que los competidores subirán las primas de forma arbitraria.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5417,7 +5417,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Guía del Comprador y Resumen de la Póliza"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "En un reemplazo, el agente debe entregar al solicitante el Aviso Concerniente al Reemplazo, firmado por ambos. También debe listar las pólizas que se van a reemplazar.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5432,7 +5432,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Es ilegal mala-representar la naturaleza o los hechos verdaderos de una póliza a o de sus beneficios para inducir a un asegurado que entregue una póliza y la substituya por otra."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Sustituir pólizas solo para ganar comisiones es churning, y es ilegal. También son ilegales el boicot, la discriminación entre personas de la misma clase y tergiversar una póliza para inducir un reemplazo.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5447,7 +5447,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Proporcionar al agente un aviso previo de 60 días."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Al terminar un nombramiento, la aseguradora debe avisar por escrito al Departamento dentro de los 30 días y, por regla general, dar al agente 60 días de aviso previo. No se exige un aviso previo de 30 días al Comisionado.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5462,7 +5462,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Dueños de pólizas"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "En una compañía mutua, los dueños de las pólizas pueden recibir dividendos, que son un reembolso de prima no garantizado. Los accionistas reciben utilidades en una compañía de acciones, no en una mutua.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5477,7 +5477,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Es equivalente a una licencia del seguro."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El certificado de autoridad lo necesitan todas las aseguradoras que operan en el estado, no solo las foráneas y ajenas. Lo emite la autoridad de seguros y equivale a la licencia de la compañía.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5507,7 +5507,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Obtener una lista de todas las pólizas de seguro de vida que serán reemplazadas"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La aseguradora reemplazante debe obtener una lista de todas las pólizas de vida que serán reemplazadas. También notifica a la aseguradora actual y conserva los archivos de reemplazo durante 3 años.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5522,7 +5522,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Separación legal durante el proceso de la aplicación"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Nunca es legal limitar la cobertura por el estado civil. Negarse a vender o cancelar porque la persona es soltera, divorciada o viuda es discriminación injusta.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5537,7 +5537,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El productor"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "En una transacción de seguros, el principal es el asegurador. El productor actúa como su representante; el dueño de la póliza es la otra parte del contrato.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5552,7 +5552,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Ingreso anual."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "La pertinencia de una anualidad se evalúa con la edad, el ingreso, la situación fiscal, la experiencia financiera y la tolerancia al riesgo del cliente. La edad del beneficiario no es uno de esos factores.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5567,7 +5567,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Devolver la propiedad a su estado original, antes del momento de la pérdida"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "La Ley de Reemplazo de Florida exige proporcionar una declaración escrita de comparación y un resumen para que el dueño pueda contrastar la póliza actual con la propuesta.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5597,7 +5597,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Durante 6 años después del primer contacto con el consumidor"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "La información obtenida de consumidores mayores y usada para recomendar una transacción de seguro debe conservarse durante 5 años después de completada la transacción.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5612,7 +5612,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El Departamento sólo necesita ser notificado si cambia la dirección de negocios de un individuo."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Si el licenciatario cambia su dirección de residencia, debe notificarlo al Departamento dentro de 30 días. El mismo plazo aplica a cambios de nombre y otros datos de contacto.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5627,7 +5627,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Anualidad"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "La Ley de Solicitación de Seguros de Vida de Florida aplica a pólizas de término, vida entera y universal. No aplica a anualidades, seguros de grupo ni seguros de vida variables.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5657,7 +5657,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Nadie: no se permite compartir comisiones."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Las comisiones solo pueden compartirse entre agentes con licencia en la misma línea de autoridad. No se pueden pagar ni compartir con personas sin licencia.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5672,7 +5672,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "35%"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "En Florida, el negocio controlado no puede superar el 50% del total en un año. Controlado significa pólizas sobre el propio agente, su familia inmediata o sus socios.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5687,7 +5687,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Negocio controlado."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Cuando la aseguradora del agente no puede dar la cobertura que el cliente necesita y se coloca en otra aseguradora autorizada, esa cobertura se llama en exceso. No es negocio controlado ni una póliza rechazada.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5702,7 +5702,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Cargando a un cliente una prima más alta para la misma póliza que a un otro cliente en la misma clase de asegurados"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Decir que se perdona la primera prima si el cliente compra es descuento, o rebating: un incentivo que no está en la póliza. Difamar a un competidor, inducir un reemplazo perjudicial o cobrar de más a alguien de la misma clase son otras prácticas desleales.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5717,7 +5717,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Fund a retirement"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "La liquidez permite usar hoy el valor en efectivo para un gasto de emergencia. No es un plan para financiar el retiro dentro de años ni para un pago inicial futuro.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5732,7 +5732,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Individuos y familias de ingreso bajo"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El SEP está diseñado para empleadores pequeños y personas autoempleadas. Solo aporta el empleador, hasta el 25% del salario, y el dinero va a una IRA a nombre de cada empleado.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5762,7 +5762,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Vida de Término"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "La vida universal es una póliza ajustable con prima flexible: el dueño puede cambiar el pago y, dentro de límites, la cobertura. La vida entera tiene prima y beneficio fijos.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5792,7 +5792,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Revocable"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Si el dueño puede cambiar a los beneficiarios en cualquier momento, la designación es revocable. Una designación irrevocable solo se cambia con el permiso escrito del beneficiario.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5807,7 +5807,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Los empleados son los asegurados."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "En el seguro de grupo el empleador es el dueño de la póliza maestra, no el beneficiario. Los empleados son los asegurados, suelen cubrirse con término anual renovable y por lo general no presentan examen médico.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5837,7 +5837,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Los pagos paran en la primera muerte."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "En la anualidad de vida mancomunada, los pagos se detienen en la primera muerte. Si se quiere que el sobreviviente siga cobrando, hay que elegir la opción mancomunada y de superviviente.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5852,7 +5852,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Cobrar la prima."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "El productor completa solicitudes, solicita contratos y puede cobrar la prima, pero no emite pólizas a nombre de la aseguradora. La emisión corresponde a la compañía.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5867,7 +5867,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Las primas aumentan automáticamente durante la vigencia de la póliza."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "La vida universal variable tiene primas flexibles, como la universal. La vida entera variable conserva la prima fija y nivelada de la vida entera.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5882,7 +5882,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Guerra y servicio militar"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Las exclusiones estándar incluyen guerra o servicio militar, aviación y ocupaciones peligrosas. La incapacidad no es una exclusión del beneficio por muerte; de hecho, existe el anexo de exención de prima.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5912,7 +5912,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Múltiples transferencias bancarias de la cuenta en la cantidad de $5,000"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La Ley Patriota exige reportar actividad sospechosa de $5,000 o más. Varias transferencias de $5,000 pueden indicar estructuración y requieren un SAR; un retiro único grande no es, por sí solo, el supuesto del reporte.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5927,7 +5927,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Al patrimonio del titular de la anualidad."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Si el censualista o el titular muere durante la acumulación y hay un beneficiario nombrado, el valor de la anualidad se paga a ese beneficiario. No pasa primero al pariente más cercano ni se queda la compañía.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5972,7 +5972,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Flexible"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Pagar la misma cantidad el mismo día de cada mes es una prima nivelada. No es flexible, porque el monto no cambia, ni de suma global, porque no se paga todo de una vez.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -5987,7 +5987,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Un fondo de cercar"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Las primas de una anualidad fija se invierten en la cuenta general de la aseguradora, que garantiza la tasa. La cuenta separada corresponde a los productos variables.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6032,7 +6032,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El beneficiario contingente"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Solo el dueño de la póliza puede pedir cambios de prima, valor nominal, préstamos o planes. El productor y los beneficiarios no tienen esos derechos de propiedad.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6077,7 +6077,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "HR-10 (Keogh)"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "En un SEP, el empleador aporta a la IRA del empleado y esas aportaciones no se incluyen en el ingreso bruto del empleado. El SIMPLE, en cambio, recibe aportes del empleado y del empleador.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6092,7 +6092,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Peligro cubierto"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El anexo de muerte accidental paga un beneficio adicional, a menudo el doble o el triple, si la muerte resulta de un accidente según la definición de la póliza. También se le llama doble indemnización cuando paga el doble.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6122,7 +6122,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Término creciente"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "La vida entera acumula valor en efectivo. El término, incluido el creciente, y el seguro de crédito no acumulan ese ahorro.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6137,7 +6137,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "The average age and the ratio of men to women"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "El costo del seguro de vida de grupo se basa en la edad promedio del grupo y en la proporción de hombres y mujeres. No se calcula con la edad individual de cada asegurado.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6152,7 +6152,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Solicitud para reducir primas"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El préstamo automático de prima puede añadirse a una póliza permanente y evita la caducidad mientras haya valor en efectivo suficiente para cubrir la prima. Se activa después del período de gracia.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6167,7 +6167,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Período de \"loading\""
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El período durante el cual se hacen pagos a la anualidad es el período de acumulación. Después viene la anualización, cuando lo acumulado se convierte en pagos de ingreso.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6227,7 +6227,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Institucionalización permanente"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Los beneficios acelerados se adelantan por enfermedad terminal, confinamiento o una condición grave como la necesidad de un trasplante. Una incapacidad permanente, por sí sola, no es el supuesto típico de ese adelanto.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6302,7 +6302,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Creen que la solicitud es efectiva."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Durante el período de incontestabilidad, la aseguradora puede disputar el pago si la solicitud contiene información engañosa o materialmente falsa. No puede negar el reclamo solo porque la muerte ocurrió pronto o porque ya pagó otros beneficios ese año.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6347,7 +6347,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Ambos garantizan los pagos para la vida del beneficiario."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Tanto el período fijo como la cantidad fija garantizan que se paguen el principal y los intereses. Ninguna de las dos garantiza pagos de por vida; esa es la renta vitalicia.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6467,7 +6467,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El dueño de la póliza en cualquier momento durante la vida del asegurado"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "El dueño de la póliza puede cambiar la opción de liquidación en cualquier momento mientras el asegurado viva. El beneficiario no puede cambiarla a su antojo, sobre todo si hay cláusula de derroche.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6482,7 +6482,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Cláusula de facilidad de pagos."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "La exención de prima libera al asegurado del pago si queda totalmente incapacitado, tras una espera habitual de 6 meses. Por eso pagó 6 meses y luego la póliza siguió vigente sin que él pagara.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6512,7 +6512,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Provisiones de no caducidad y beneficios en vida"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El término nivelado da protección temporal, puede ser renovable y no tiene valor en efectivo. La cobertura hasta los 100 años y el ahorro interno corresponden a la vida permanente.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6557,7 +6557,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Mala-representación"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Cobrar primas distintas a personas del mismo riesgo solo por su raza es discriminación injusta. La raza no es un factor de riesgo permitido para fijar la tarifa.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6572,7 +6572,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "3 años"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "La información de consumidores mayores usada para hacer recomendaciones debe conservarse 5 años después de completada la transacción. Ese es el plazo de la norma de pertinencia en Florida.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6617,7 +6617,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Seguridad"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Las primas que cobra el agente se mantienen en capacidad fiduciaria: son fondos en fideicomiso y deben entregarse a quien corresponda. No son dinero personal del agente.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6632,7 +6632,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Un reembolso solo de la prima no devengada."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Dos semanas son 14 días, el período de mirada gratis en Florida. Si el dueño devuelve la póliza dentro de ese plazo desde la entrega, recibe el reembolso total de la prima.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6647,7 +6647,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "La designación se cambiará por beneficiario secundario."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "En Florida, designar al cónyuge como beneficiario se anula automáticamente con el divorcio, salvo que el asegurado deje por escrito que desea mantenerlo. La póliza en sí no se cancela.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6677,7 +6677,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Pólizas ofrecidas por una sociedad fraternal de beneficencia."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Las anualidades no están sujetas a la Ley de Solicitación de Seguros de Vida. Esa ley sí aplica al término, la vida entera y la universal.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6707,7 +6707,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El agente debe ser nombrado por cada asegurador."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Si el agente representa a más de un asegurador, debe estar nombrado por cada uno. Un solo nombramiento no cubre a todas las compañías.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6767,7 +6767,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Dentro de los 30 días de la compra"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El nuevo asegurado puede revisar la póliza y devolverla dentro de 14 días después de la entrega, con reembolso completo. No necesita la aprobación previa del agente.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6782,7 +6782,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Raza"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Entre personas de la misma clase y esperanza de vida, la ocupación sí puede influir en la prima si representa un riesgo real, como un piloto o un bombero. La raza, la ascendencia y el estado civil no pueden usarse para discriminar.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -6812,7 +6812,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Compañía mutua."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Una compañía mutua es propiedad de sus asegurados, los dueños de pólizas. Una compañía de acciones es propiedad de los accionistas.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7127,7 +7127,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Certificado de autoridad"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "En un plan de un solo empleador, al empleador se le emite el contrato maestro. Cada empleado recibe un certificado de seguro, no el contrato maestro.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7142,7 +7142,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Término disminuyente tendrá una prima que disminuye."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "En las pólizas de término, la prima es nivelada durante el plazo, salvo en el anual renovable, donde sube cada año. En el término decreciente baja el beneficio, no la prima.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7157,7 +7157,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Estándar (normal)"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Los suscriptores clasifican el riesgo como preferido, estándar o subestándar. Estándar, o normal, es el riesgo promedio, con prima promedio.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7172,7 +7172,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Producto"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El pago en efectivo del beneficio por muerte también se llama suma global: se entrega todo de una vez. Es la opción de liquidación por defecto si no se elige otra.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7187,7 +7187,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "La cantidad suscrita puede ser aumentada."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "La ventaja de reinstalar, en vez de comprar una póliza nueva, es que se conserva la edad original para calcular la prima. Hay que pagar atrasos con intereses y presentar prueba de asegurabilidad.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7202,7 +7202,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Desastre común."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Si el asegurado y el beneficiario mueren en el mismo accidente y el beneficio se paga al patrimonio del asegurado, operó la cláusula de desastre común. Se asume que el beneficiario murió primero.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7217,7 +7217,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Alguien quien es mayor de 25 años de edad."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Los planes calificados pueden excluir a quien no cumple 1,000 horas al año. Quien trabaja solo 400 horas no calificaría para participar en un Keogh.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7232,7 +7232,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Los beneficios recibidos se consideran un ingreso gravable."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Los acuerdos de compra y venta normalmente se financian con seguro de vida sobre los socios. Las primas no son deducibles como las de un gasto ordinario, y el beneficio se usa para comprar la parte del socio fallecido.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7247,7 +7247,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Libres de impuestos federales."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Si el beneficiario cobra el beneficio de vida en suma global, ese monto está libre del impuesto federal sobre la renta. No es una deducción: simplemente no se incluye como ingreso gravable.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7262,7 +7262,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Pagar el valor efectivo de la póliza."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Si el suicidio ocurre dentro de los primeros 2 años de la póliza, la aseguradora no paga el beneficio por muerte y reembolsa las primas. Después de 2 años, el suicidio ya no es exclusión.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7277,7 +7277,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Cuando el asegurador aprueba la solicitud"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Si la prima no se pagó con la solicitud, la póliza entra en vigor cuando se paga la primera prima y se entrega el contrato. Si la prima se pagó con la solicitud y hubo recibo condicional, la cobertura puede empezar antes, según las condiciones de ese recibo.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7292,7 +7292,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Una prima anual variable para la duración de la vida del asegurado"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "La vida ordinaria es vida entera de prima continua: se paga una prima nivelada durante toda la vida del asegurado. El beneficio y la prima no cambian.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7307,7 +7307,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Vida entera."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El término convertible permite cambiar una póliza sin valor en efectivo por una permanente que sí lo acumula, sin prueba de asegurabilidad. Renovable solo continúa el mismo término.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7322,7 +7322,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Beneficio de muerte"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "En la vida entera de equidad indexada, la prima, el plazo y el beneficio por muerte son fijos; lo que no es fijo es el crecimiento del valor en efectivo, ligado a un índice y protegido por un piso mínimo.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7337,7 +7337,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Asegurar la cobertura para todos los aspirantes."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "La FCRA protege al consumidor contra la circulación de información personal o financiera inexacta u obsoleta. No garantiza cobertura a todos los solicitantes ni impide la selección adversa.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7352,7 +7352,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Devolver la solicitud al solicitante para que la complete"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Si la solicitud está incompleta, la aseguradora debe devolverla para que el solicitante la complete. No se emite la póliza ni se rellenan los espacios en blanco por cuenta propia.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7367,7 +7367,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Costo de vida."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "La asegurabilidad garantizada permite comprar cobertura adicional en fechas futuras o eventos como casarse, sin prueba de asegurabilidad. El costo de vida ajusta el monto por inflación, que es otra cosa.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7382,7 +7382,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Garantiza que una póliza será emitida por la cantidad pedida en la solicitud."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El recibo condicional busca dar cobertura desde una fecha anterior a la emisión de la póliza, si se cumplen las condiciones. No garantiza que la póliza se emita ni prueba por sí solo que el riesgo ya fue aceptado.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7397,7 +7397,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Un índice como \"Standard y Poor's 500\"."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "En una anualidad indexada a acciones, la tasa se basa en un índice como el S&P 500, con un piso de protección. No depende de una cuenta separada ni de un portafolio elegido por el censualista.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7412,7 +7412,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Una notificación sobre la privacidad"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El resumen de la póliza muestra, para esa póliza concreta, la prima, el valor de rescate, el valor en efectivo y el beneficio por muerte en años específicos. La Guía del Comprador es genérica y educativa.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7427,7 +7427,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Período de gracia"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "El período de gracia extiende la cobertura más allá de la fecha de vencimiento de la prima: 30 días en una póliza individual de vida en Florida. Si el asegurado muere en ese plazo, se paga el beneficio menos la prima pendiente.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7472,7 +7472,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Puede permitir contribuciones ilimitadas."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Un plan calificado da ventaja fiscal al empleador y al empleado: aportaciones deducibles, crecimiento diferido y reglas de no discriminación. Debe tener un calendario de adquisición de derechos y límites de aportación.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7487,7 +7487,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Acuerdo de compra y venta."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Los usos personales del seguro de vida incluyen proteger a los sobrevivientes, crear patrimonio y conservarlo. El acuerdo de compra y venta es un uso de negocios, no personal.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7502,7 +7502,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Que no se pierda el valor en efectivo"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Los valores de no caducidad garantizan que el dueño no pierde el valor en efectivo si la póliza caduca o se entrega. No garantizan dividendos ni que las primas nunca aumenten.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7517,7 +7517,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El asegurado puede convertir la cobertura a una póliza individual dentro de los 31 días."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Al convertir la cobertura de grupo, la nueva póliza debe ser de vida entera, no de término. La conversión se hace en 31 días, sin prueba de asegurabilidad, y la prima se basa en la edad alcanzada.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7532,7 +7532,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Vida universal - Opción A"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "En la Opción A de vida universal, el beneficio es nivelado y el valor en efectivo forma parte de esa suma. El IRS exige un margen entre el valor en efectivo y el beneficio por muerte para que el contrato siga siendo seguro de vida; por eso se habla de separar ambos valores.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7547,7 +7547,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Los pagos en la anualidad se mantienen en la cuenta general de la compañía."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "En una anualidad variable, los pagos no están garantizados porque dependen de la cuenta separada. Se requiere licencia de valores y el dinero no se queda en la cuenta general.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7562,7 +7562,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Vida entera"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Vida pagada a los 65 años es pago limitado: las primas terminan a esa edad y la cobertura sigue hasta los 100. El término renovable no es vida con pagos limitados.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7577,7 +7577,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Reinstalación."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "La cláusula de incontestabilidad impide que la aseguradora niegue un reclamo por errores de la solicitud después de 2 años. Las excepciones son el fraude intencional y el error de edad o sexo.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7592,7 +7592,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Cuando hay un cambio del beneficiario"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "En el seguro de vida, el interés asegurable debe existir en el momento de la solicitud. No hace falta que exista al momento de la muerte.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7607,7 +7607,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Valor de rescate en efectivo."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Las opciones de no caducidad son término extendido, seguro saldado reducido y valor de rescate en efectivo. Interés solamente es una opción de liquidación del beneficio por muerte, no de no caducidad.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7622,7 +7622,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Exoneración de prima."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "El período de suspensión, o período inactivo, va desde que el hijo menor cumple 16 años hasta que el cónyuge sobreviviente cumple 60. En ese lapso el cónyuge no recibe beneficios de Seguro Social.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7637,7 +7637,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Trimestralmente"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Pagar la prima anualmente produce el costo total más bajo, porque los modos más frecuentes suelen llevar recargo. Mensual y trimestral resultan más caros al año.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7652,7 +7652,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El seguro de vida universal variable está regulado solamente por FINRA."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "La vida entera variable garantiza un beneficio por muerte mínimo. La universal variable no da esa misma garantía fija: el beneficio es variable y la prima es flexible.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7682,7 +7682,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "La demanda de muerte será rechazada."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Con recibo condicional y prima pagada, si el solicitante muere al día siguiente el beneficiario cobra el beneficio completo solo si se determina que el solicitante calificaba para la póliza.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7697,7 +7697,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Permanece nivelado."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "En la Opción B de vida universal, el beneficio por muerte es la suma asegurada más el valor en efectivo. Por eso el beneficio aumenta a medida que crece el valor en efectivo.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7712,7 +7712,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Si la licencia del agente ha sido suspendida temporalmente"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El nombramiento de un agente no se puede transferir a otra persona bajo ninguna circunstancia. Cada agente debe tener su propio nombramiento vigente.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7727,7 +7727,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Absoluta"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La OIR tiene autoridad plena para examinar las actividades de la aseguradora y verificar el cumplimiento de las leyes de prácticas comerciales desleales. Esa supervisión de las compañías le corresponde a la OIR.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7742,7 +7742,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Local."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Una aseguradora con certificado de autoridad en el estado donde opera se considera autorizada, o admitida. Sin ese certificado es no autorizada y no puede vender legalmente.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7757,7 +7757,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Recíproca"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Si el asegurado recibió un dividendo no gravable, la póliza es de una compañía mutua. Los dividendos de una mutua son reembolso de prima y no están garantizados cada año.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7772,7 +7772,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Foránea"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Una compañía formada bajo las leyes de este estado es doméstica. Foránea es la de otro estado de EE.UU.; ajena o extranjera es la de otro país.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7787,7 +7787,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El Departamento de Seguros y el Departamento de Finanzas"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "La Comisión de Servicios Financieros supervisa dos oficinas: la Oficina de Regulación de Seguros y la Oficina de Regulación Financiera. La NAIC no es una de esas oficinas estatales.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7802,7 +7802,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Alien"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Una aseguradora domiciliada en Montana que opera en Wyoming es foránea en Wyoming, porque viene de otro estado de EE.UU. Doméstica sería solo en Montana; ajena sería de otro país.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7817,7 +7817,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Un empleado asalariado que anuncia y solicita seguro"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Quien anuncia y solicita seguros necesita licencia de productor. No la necesitan quienes solo producen anuncios, dan información administrativa de un plan grupal o ejercen funciones ejecutivas sin vender.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7832,7 +7832,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El costo de la cobertura pagado por el empleador se grava a los empleados."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Si el empleador ofrece $10,000 de seguro de grupo, el costo es un gasto deducible para el empleador. Como no supera $50,000, ese costo no se grava al empleado.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7862,7 +7862,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El tipo de póliza de seguro de vida obtenida determinará qué regulaciones de reemplazo serán requeridas."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Las reglas de reemplazo no aplican al seguro de grupo. Si el empleador cambia la póliza grupal por otra similar con otra aseguradora, no se activan esas regulaciones.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7877,7 +7877,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Negar un reclamo dentro de los 10 días de la recepción de la prueba de pérdida"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "No reconocer un reclamo dentro de los 30 días de la prueba de pérdida es una práctica desleal de liquidación. Negar un reclamo después de investigarlo, o negociar de buena fe, no es por sí solo esa violación.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7892,7 +7892,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Una aseguradora con oficina en otro país"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Una aseguradora foránea es la que tiene su oficina principal en otro estado. Si la oficina está en otro país, es ajena o extranjera.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7907,7 +7907,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El nombre del agente que redacta."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "El certificado de seguro de grupo incluye el número de póliza, el nombre del asegurado y una descripción de la protección. No tiene que incluir el nombre del agente que lo redactó.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7922,7 +7922,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Enviar las primas a la compañía de seguros rápidamente"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Enviar las primas a la aseguradora con prontitud es un deber fiduciario. El agente tiene esos fondos en confianza y no puede retenerlos ni mezclarlos con los suyos.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7937,7 +7937,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Recibir múltiples multas por exceso de velocidad"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Falsificar una firma en una solicitud es causa suficiente para rechazar, suspender o revocar la licencia. No vender un número mínimo de pólizas no es, por sí solo, esa causa.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7952,7 +7952,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Seguro de grupo"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "El seguro de grupo es el que entrega certificados a los asegurados. El dueño recibe la póliza maestra; en el seguro individual se emite una póliza al dueño.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7967,7 +7967,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Expiración de la licencia."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Si en 48 meses, es decir 4 años, el licenciatario no mantiene un nombramiento, la licencia expira o se cancela. Tener licencia sin nombramiento no permite hacer transacciones.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7982,7 +7982,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "La fecha en la que se firmó la solicitud."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El resumen de la póliza debe mencionar la fecha en que se preparó. Esa fecha identifica el documento que se entrega con la póliza.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -7997,7 +7997,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Coerción."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Cualquier estímulo en la venta que no esté especificado en la póliza es descuento, o rebating. La conmutación es un reemplazo mediante engaño, y la coerción es obligar a comprar.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8012,7 +8012,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "3 años"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Si el empleador cancela todo el plan grupal, el empleado puede convertir a una póliza individual solo si estuvo asegurado al menos 5 años. Si el empleado deja el grupo, el plazo de conversión es de 31 días y no exige esos 5 años.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8027,7 +8027,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Descuentos"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "La conmutación, o twisting, es la mala representación que induce al asegurado a cancelar, caducar o cambiar de póliza en su perjuicio. El churning es el reemplazo dentro de la misma compañía solo para ganar comisión.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8042,7 +8042,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Por NAIC"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Las asociaciones de garantía, como FLAHIGA, se financian con aportes de sus miembros, las aseguradoras autorizadas. No las financia el gobierno ni la NAIC.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8057,7 +8057,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Tomar posesión de la propiedad de la aseguradora y dirigir el negocio de la aseguradora"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Una orden de rehabilitación permite tomar posesión de la propiedad de la aseguradora y dirigir su negocio, para intentar salvarla. La liquidación, en cambio, cierra la compañía y reparte sus activos.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8072,7 +8072,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "La garantía de seguro"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El contrato de seguro es el acuerdo por el cual el asegurador se compromete a indemnizar pérdidas específicas a cambio de una prima. Esa es la definición básica del contrato.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8087,7 +8087,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Titulares de pólizas de seguros de vida."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Los certificados de cobertura se emiten a los participantes del plan grupal. El empleador o patrocinador recibe la póliza maestra.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8102,7 +8102,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Propiedad"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La diferencia principal entre una compañía de acciones y una mutua es la propiedad: accionistas frente a dueños de pólizas. De ahí se derivan el control y el tipo de dividendos.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8117,7 +8117,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Un acuerdo entre una aseguradora doméstica y una extranjera"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El reaseguro es un acuerdo entre una aseguradora cedente y una aseguradora que asume parte del riesgo. No es un contrato entre la aseguradora y el asegurado.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8132,7 +8132,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "90"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Si el dueño no elige otra opción de no caducidad dentro de 60 días después del vencimiento de la prima en mora, entra en vigor la opción predeterminada de la póliza, que suele ser el término extendido.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8147,7 +8147,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Formularios de pólizas."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "La OIR aprueba formularios, supervisa el financiamiento de primas y regula la liquidación de viáticos. La emisión de valores corresponde a la regulación financiera, no a la OIR.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8162,7 +8162,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "En una suma global"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Si ni el dueño ni el beneficiario eligen una opción de liquidación, el beneficio se paga en suma global. Esa es la forma de pago por defecto.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8192,7 +8192,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Proporciona protección pura contra la muerte."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El seguro a término es protección pura por un plazo y no tiene valor en efectivo ni beneficios en vida. Decir que sí los tiene es falso.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8207,7 +8207,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Opción de no caducidad"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El anexo de asegurabilidad garantizada permite comprar cobertura adicional, por ejemplo al casarse, sin comprobante de asegurabilidad. El anexo de cónyuge cubre otra vida; no aumenta la cobertura del asegurado.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8222,7 +8222,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Edad de emission."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Al convertir la cobertura grupal, la prima de la póliza individual se basa en la edad alcanzada del asegurado, no en la tarifa de grupo ni en la edad de emisión original.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8237,7 +8237,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Entregarle la póliza de seguro al asegurador"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "La cláusula de cesión permite al dueño transferir los derechos de la póliza a otra persona. No permite cambiar al asegurado sin consentimiento de la aseguradora.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8282,7 +8282,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "1,000"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El SIMPLE IRA está pensado para empresas con 100 empleados o menos. Aportan el empleado y el empleador.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8297,7 +8297,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Opciones de dividendos."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El valor en efectivo y el derecho a préstamos son beneficios en vida de la vida entera: el dueño puede usarlos mientras el asegurado vive. Las opciones de no caducidad aplican cuando se deja de pagar.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8312,7 +8312,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Prima única."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Aportar cuotas fijas a la anualidad es una prima nivelada. La prima flexible cambia; la prima única se paga de una sola vez.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8357,7 +8357,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Ser una póliza de seguro de vida a término"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Para que una póliza tenga opción de préstamo debe tener valor en efectivo. El término no acumula ese valor, así que no permite préstamos.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8372,7 +8372,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Riesgo estándar"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Un hombre de 30 años en excelente salud, sin problemas médicos ni pasatiempos peligrosos, se clasifica como riesgo preferido y paga la prima más baja.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8402,7 +8402,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "10%"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Retirar de una anualidad antes de los 59 1/2 años genera, por regla general, una penalidad del 10% sobre la parte tributable, además del impuesto ordinario. A los 55 años esa penalidad aplica, salvo una excepción.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8432,7 +8432,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Domestic"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Las aseguradoras se clasifican por el lugar de constitución como domésticas, foráneas o ajenas. National no es una de esas clasificaciones.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8462,7 +8462,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Beneficiario"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El dueño de la póliza debe tener interés asegurable en el asegurado al momento de la solicitud. El beneficiario no necesita interés asegurable.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8507,7 +8507,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El suscriptor"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "En las pólizas de vida variable, el dueño elige las subcuentas donde se invierten las primas dentro de la cuenta separada. El agente y el suscriptor no toman esa decisión de inversión.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8522,7 +8522,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "65"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "En la vida entera, el valor en efectivo iguala el monto nominal a los 100 años, cuando la póliza madura. Las edades 59 1/2 y 70 1/2 pertenecen a reglas de jubilación, no a la madurez de la póliza.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8537,7 +8537,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El tribunal"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Si al morir el asegurado no se había elegido una opción de liquidación, el beneficiario puede decidir cómo recibir el beneficio. Si nadie elige, se paga en suma global.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8567,7 +8567,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Paga un beneficio por muerte luego del fallecimiento del último asegurado."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "La vida conjunta, o mancomunada, fija la prima según la edad promedio de los asegurados y paga al fallecer el primero. La de último sobreviviente paga cuando muere el último.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8582,7 +8582,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Fija"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La anualidad fija garantiza una tasa de rendimiento mínima. La variable no garantiza esa tasa; diferida e inmediata describen cuándo empiezan los pagos, no la garantía de interés.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8597,7 +8597,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Período de pago"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Los aportes mensuales a la anualidad se hacen durante el período de acumulación, cuando el dinero crece. La distribución o anualización viene después.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8612,7 +8612,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "1 año."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Para que las ganancias de una Roth IRA salgan libres de impuestos, la cuenta debe haber estado abierta al menos 5 años y el dueño debe tener 59 1/2 años o cumplir otra condición calificada.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8627,7 +8627,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Nunca recibirá interés más de 3%."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Si la anualidad fija garantiza 3%, el pensionado nunca recibirá menos de ese 3%. La aseguradora puede acreditar más, pero no menos que la tasa garantizada.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8642,7 +8642,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Muerte resultando de una incapacidad a largo plazo"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El anexo de muerte accidental cubre una muerte causada por un accidente, como una colisión de frente. Un ataque al corazón o una muerte por incapacidad prolongada no son accidentes cubiertos por ese anexo.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8657,7 +8657,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Beneficiario"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Al emitir una anualidad se considera la expectativa de vida del pensionado o censualista, porque sobre su vida se calculan los pagos. El dueño y el beneficiario pueden ser otras personas.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8672,7 +8672,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Los beneficios terminan con la muerte del pensionado."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "En la anualidad cierta, si el censualista muere el beneficiario recibe lo que falte del período o de la cantidad pactada. Decir que los beneficios terminan con su muerte es falso.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8687,7 +8687,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El dueño de la póliza"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El beneficiario primario tiene el derecho preferente al beneficio por muerte. El contingente cobra solo si el primario ya no vive; si no hay beneficiarios, el dinero va al patrimonio del asegurado.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8702,7 +8702,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Solo interés"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Con la opción de solo interés, la aseguradora retiene el principal y paga al beneficiario únicamente los intereses a intervalos regulares. El capital puede entregarse después.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8717,7 +8717,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Suscriptor."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El interés asegurable válido se establece entre el asegurado y el dueño de la póliza. El beneficiario no necesita tener interés asegurable.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8747,7 +8747,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Las contribuciones de los empleados son obligatorias."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "En un 401(k) el empleado decide cuánto aportar de su sueldo y la empresa puede igualar esa aportación, el llamado match. Es un plan calificado, con límites anuales, y la aportación del empleado no es obligatoria.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8762,7 +8762,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Vida con período cierto"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Si ambos quieren ingreso de por vida y que el sobreviviente siga cobrando, deben elegir vida mancomunada y sobreviviente. La vida mancomunada se detiene en la primera muerte.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8777,7 +8777,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Representación material."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Una garantía es una declaración absolutamente cierta de la que depende la validez de la póliza. Una representación solo se cree verdadera según el leal saber del solicitante.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8822,7 +8822,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Ley de Informes de Crédito Justos"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "La Ley de Rehabilitación y Liquidación de Aseguradoras protege a los asegurados cuando una compañía se vuelve insolvente. Gramm-Leach-Bliley trata de privacidad, y la FCRA de informes de crédito.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8837,7 +8837,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El productor obtiene una licencia para solicitar negocios controlados."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Obtener la licencia para solicitar negocio controlado es causa legal para suspenderla. El negocio controlado no puede pasar del 50%, y usarlo como propósito de la licencia está prohibido.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8897,7 +8897,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Asegurados."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Los agentes representan al asegurador. Actúan en nombre de la compañía que los nombra, no como representantes del asegurado.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8972,7 +8972,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "65 años de edad."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "En Florida, una persona de 15 años o más puede celebrar un contrato de seguro de vida o de anualidad. La licencia de agente exige 18 años.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -8987,7 +8987,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Eliminar la responsabilidad de una aseguradora"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "El propósito principal del reaseguro es proteger a las aseguradoras contra pérdidas catastróficas, cediendo parte del riesgo a otra compañía. No elimina por completo la responsabilidad de la cedente.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9017,7 +9017,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Sólo se permite cuando los agentes son designados por la misma aseguradora."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El reparto de comisiones solo se permite entre agentes con licencia en la misma línea de autoridad. No se puede compartir con cualquiera que haya ayudado a solicitar el contrato.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9062,7 +9062,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "10 años"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Las aseguradoras reemplazantes deben conservar los registros de reemplazo durante 3 años. Ese plazo está en la norma de reemplazo de Florida.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9092,7 +9092,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "2 años"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Los agentes deben conservar al menos 5 años, después de completada la transacción, la información de consumidores mayores usada para recomendar anualidades.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9122,7 +9122,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Una violación de las prácticas comerciales justas."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Si solo el 30% de las comisiones proviene de negocio controlado, la práctica es legal. El límite de Florida es 50%; por debajo de ese porcentaje no hay violación.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9137,7 +9137,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Se cancelará la póliza y se reembolsarán todas las primas pagadas."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Al finalizar el divorcio, la designación del excónyuge como beneficiario se anula en Florida, salvo que el titular haya dejado por escrito su deseo de mantenerla. La póliza no se cancela por el divorcio.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9197,7 +9197,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Designar agentes"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El Director Financiero puede emitir citaciones en el ejercicio de su autoridad. Quien no responde una citación del CFO se expone a una multa de $1,000.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9212,7 +9212,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Accionistas corporativos"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Una sociedad de beneficios fraternales asegura a los miembros de una logia u organización afiliada. No vende al público en general ni a accionistas.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9242,7 +9242,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Un empleado de una aseguradora encargado de tareas administrativas."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Quien gestiona seguros a cambio de una comisión debe tener licencia de productor. Las tareas administrativas, la asistencia técnica o el manejo de información masiva no exigen esa licencia.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9287,7 +9287,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Deducibles de impuestos por parte del empleado."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Las primas que el empleador paga por el seguro de vida grupal son deducibles para el empleador. Para el empleado, el costo tributa solo si la cobertura supera $50,000.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9302,7 +9302,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Costos de hospital del empleado clave"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "El seguro de persona clave puede usarse para cubrir los costos de capacitar o contratar a un reemplazo. No paga compensación laboral ni gastos de hospital del empleado.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9317,7 +9317,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Anotar en la aplicación el motivo del cambio."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Nunca se borra una respuesta de la solicitud. Se puede tachar, corregir y pedir las iniciales, completar una solicitud nueva o anotar el motivo del cambio.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9347,7 +9347,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El dinero continuará creciendo diferido de impuestos hasta el período de la liquidación, y luego se pagará al beneficiario."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Si el censualista muere durante la acumulación, el beneficiario recibe las primas pagadas o el valor en efectivo, lo que sea mayor. Esa es la garantía de muerte de la anualidad diferida antes de anualizar.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9362,7 +9362,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Explicar el procedimiento de clasificación si la póliza se clasificó diferente a la que se solicitó."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Al entregar la póliza, el productor debe cobrar la prima pendiente, explicar disposiciones, exclusiones y anexos, y explicar si la póliza se clasificó distinto de lo solicitado. No está obligado a informar al cliente la comisión ganada.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9377,7 +9377,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El censualista no puede ser la misma persona que el dueño de la anualidad."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "El censualista debe ser una persona natural, su esperanza de vida determina los pagos y él recibe los beneficios. Sí puede ser la misma persona que el dueño de la anualidad; decir que no puede serlo es falso.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9392,7 +9392,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El empleador es el dueño y la persona clave es el beneficiario."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "En el seguro de persona clave, el empleador es el dueño y el beneficiario, y también paga la prima. La familia del empleado no tiene derecho al beneficio.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9407,7 +9407,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Después de la entrega de efectivo, el asegurado está cubierto por un período de gracia de un mes."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Al tomar el valor de rescate, la parte que supera las primas pagadas tributa como ingreso ordinario. La póliza termina y la aseguradora ya no debe el beneficio por muerte.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9422,7 +9422,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Unilateral"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Si el contrato no se negocia y el asegurado solo puede aceptarlo o rechazarlo, es un contrato de adhesión. Lo redacta la aseguradora.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9437,7 +9437,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Solamente licencia de seguro de vida"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Para vender anualidades variables se necesitan la licencia de seguro de vida y la licencia de valores. Solo una de las dos no basta.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9452,7 +9452,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Elevado."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Un riesgo subestándar también se llama clasificado: es mayor riesgo y paga prima más alta. Declinado significa que la aseguradora rechazó el riesgo.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9467,7 +9467,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Buena fe."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Las pólizas iniciadas por desconocidos, como STOLI o IOLI, contradicen el principio de interés asegurable. Un extraño no sufre pérdida financiera si el asegurado muere.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9482,7 +9482,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Vida entera"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El término da la mayor protección temporal por la prima más baja, útil cuando los recursos son limitados. No acumula valor en efectivo, pero cubre un monto alto durante el plazo.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9497,7 +9497,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Las primas son típicamente más altas que en una póliza individual porque no hay examen médico."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El costo del seguro de grupo se basa en la edad promedio y en la proporción de mujeres y hombres del grupo. La conversión es a vida entera, no a término, y el patrocinador recibe el contrato maestro.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9512,7 +9512,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El valor de efectivo"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "En el término decreciente disminuye la cantidad suscrita, no la prima. Por eso se usa para hipotecas y préstamos, cuya deuda baja con el tiempo.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9527,7 +9527,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Conversión"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El término extendido mantiene el mismo monto nominal y por eso ofrece la protección de seguro más alta entre las opciones de no caducidad. El saldado reducido baja el monto; el rescate termina la cobertura.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9542,7 +9542,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Si el beneficiario primario muriera antes que el asegurado"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La hija, beneficiaria contingente, cobra solo si la beneficiaria primaria murió antes que el asegurado. Mientras la primaria viva al momento de la muerte, ella recibe el beneficio.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9557,7 +9557,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Determinada por la salud del asegurado."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Si el término nivelado se renueva, la prima se ajusta a la edad del asegurado al momento de la renovación. No se pide prueba de salud, pero el precio sube con la edad.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9572,7 +9572,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Anualidad de vida mancomunada."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La anualidad de vida mancomunada paga a dos o más personas y el ingreso termina con la primera muerte. La mancomunada y de sobrevivientes sigue pagando mientras viva al menos una.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9587,7 +9587,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El ingreso pasado."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Al clasificar un riesgo, el suscriptor revisa ocupación, historial médico, condición física, hábitos y conducta. El ingreso pasado no es uno de los factores de suscripción de vida.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9602,7 +9602,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Tras la primera muerte"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "La póliza de último sobreviviente paga el beneficio por muerte cuando fallece el último de los asegurados. No paga a la primera muerte ni reparte el beneficio en dos mitades.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9617,7 +9617,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El productor (agente)"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "El productor es responsable de que la solicitud quede completa y correcta antes de enviarla. Una solicitud incompleta retrasa la emisión y debe devolverse.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9632,7 +9632,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Póliza de beneficios acelerados."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Si el valor en efectivo crece más rápido que en un contrato de vida de siete pagos, la póliza es un contrato de dotación modificada, o MEC. Pierde ventajas fiscales: los retiros y préstamos tributan en orden LIFO y pueden tener 10% de penalidad antes de 59 1/2.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9647,7 +9647,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Período de vistazo gratis."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El préstamo automático de prima se activa al final del período de gracia, si la prima sigue sin pagarse y hay valor en efectivo suficiente. Así se evita la caducidad.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9662,7 +9662,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Partes competentes."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Un contrato legalmente vigente necesita oferta y aceptación, consideración, partes competentes y propósito legal. El consentimiento del beneficio no es uno de esos elementos.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9677,7 +9677,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Las ganancias crecen diferidas de impuestos."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "En una anualidad calificada, las aportaciones del empleador sí son deducibles, el plan debe cumplir requisitos del IRS, las ganancias crecen diferidas y los retiros tributan. Decir que las aportaciones del empleador no son deducibles es falso.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9692,7 +9692,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Solamente a ciertos grupos de empleados."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Una anualidad o plan protegido de impuestos, es decir calificado, está disponible solo para ciertos grupos de empleados o para quienes cumplen las reglas del plan, no para cualquier persona sin restricción. Los 403(b), por ejemplo, son para escuelas, iglesias y organizaciones sin fines de lucro.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9707,7 +9707,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Valor efectivo"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "En un retiro parcial de vida universal, la parte tributable es el interés o ganancia, no el principal ya aportado. El retiro reduce el beneficio por muerte y no se devuelve.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9722,7 +9722,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El género del aspirante."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Si quien solicita la póliza y quien será asegurado son personas distintas, la aseguradora exige que exista interés asegurable entre ellas. Sin esa relación, el contrato no tiene propósito legal.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9737,7 +9737,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "La opción de dividendo anual"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Recibir cada año un cheque por el dividendo es la opción de dividendo en efectivo. Las otras opciones usan el dividendo para reducir la prima o dejarlo acumulado con interés.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9752,7 +9752,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Es una opción de la contingencia de la vida."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "La anualidad de vida con mínimo garantizado, como el reembolso o el período cierto, sí garantiza que el principal restante se pague al beneficiario si el pensionado muere. Decir que no lo garantiza es falso; además es una opción de contingencia de vida.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9767,7 +9767,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Empleador en la vida de un empleado clave"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El deudor no tiene interés asegurable en la vida del acreedor. Sí lo tienen los socios entre sí, el hijo en la vida del padre y el empleador en la de un empleado clave.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9782,7 +9782,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Vida ajustable"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "La anualidad protege contra el riesgo de sobrevivir a los propios ahorros, porque puede pagar un ingreso de por vida. El seguro de vida protege sobre todo contra la muerte prematura.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9797,7 +9797,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Vida mancomunada."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "La opción mancomunada y sobreviviente paga durante toda la vida de dos o más beneficiarios: al morir uno, el otro sigue cobrando. La vida mancomunada se detiene en la primera muerte.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9827,7 +9827,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Las tasas de interés proyectadas."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El pago de una renta vitalicia al beneficiario se calcula con la cantidad suscrita, la expectativa de vida de la beneficiaria y las tasas de interés proyectadas. La edad del asegurado al morir no determina ese pago, porque el ingreso se basa en la vida de quien lo recibe.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9842,7 +9842,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Peligros."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El seguro es un contrato en el que una entidad protege a otra frente a una pérdida. El riesgo se transfiere a cambio de una prima.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9857,7 +9857,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Trabajadores del gobierno."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El 403(b), también llamado TSA, está disponible para maestros y organizaciones no lucrativas, además de escuelas e iglesias. No es el plan de los trabajadores independientes ni, en general, del gobierno postal.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9902,7 +9902,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Vida grupal"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "La vida entera da protección permanente, hasta la muerte o los 100 años, y acumula valor en efectivo. El término, el crédito y el grupo típico son coberturas temporales.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9917,7 +9917,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Período fijo"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Si el beneficiario quiere que el principal y los intereses se paguen durante 10 años, elige período fijo. En esa opción el plazo está definido y la aseguradora calcula el pago.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9932,7 +9932,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Préstamo automático de póliza"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Si pasan dos períodos de gracia sin pago y la póliza sigue vigente, operó el préstamo automático de prima: la aseguradora tomó del valor en efectivo lo necesario para cubrir las primas.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9947,7 +9947,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Pagador."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El anexo de costo de vida ajusta el monto nominal según un índice, como el Índice de Precios al Consumidor, para que la cobertura no pierda poder adquisitivo.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9962,7 +9962,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Proporcionar un ingreso garantizado por cierto período del tiempo"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La opción de período fijo proporciona un ingreso garantizado durante un plazo determinado. No garantiza pagos de por vida ni una cantidad mensual elegida por el beneficiario; eso último es la cantidad fija.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9977,7 +9977,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Las cantidades de dividendos están garantizados en la póliza."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Los dividendos no están garantizados. Pueden ser mayores si hay mejor inversión, menores costos o una suscripción favorable, pero la póliza no promete una cantidad.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -9992,7 +9992,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Sí, pero solo si el grupo tiene más de 35 miembros."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Un grupo formado solo para obtener seguro colectivo no califica. El grupo debe existir para un fin distinto del seguro.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10007,7 +10007,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Un agente ofrece compartir a su comisión con un asegurado."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Distorsionar los beneficios para inducir un reemplazo es conmutación, no descuento. Ofrecer la casa del lago, boletos o parte de la comisión a cambio de la compra sí es descuento o rebating.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10022,7 +10022,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Período de gracia"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Devolver la póliza a los 5 días está dentro del período de mirada gratis de 14 días en Florida, contado desde la entrega, y da derecho al reembolso total de la prima.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10037,7 +10037,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Hacer una declaración engañosa o falsa sobre una persona enganchó al negocio de seguro"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "La mala representación es dar información falsa o exagerada sobre la póliza, por ejemplo en materiales de venta. Una declaración maliciosa sobre otra persona del negocio es difamación.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10052,7 +10052,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Se utiliza solamente cuando el beneficiario es un menor de edad."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "La cláusula de derroche puede proteger el producto de la póliza frente a los acreedores del beneficiario. No permite al beneficiario cambiar la opción de liquidación.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10067,7 +10067,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El agente no puede vender ninguna póliza en tiempos de guerra o de conflicto."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Un agente de vida que sirve en las Fuerzas Armadas no puede vender pólizas a un militar en servicio activo, o a su familia, si esa persona tiene un rango o grado de pago inferior.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10082,7 +10082,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Aprobado por la Oficina de Regulación de Seguros."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Ningún formulario de póliza puede emitirse, entregarse o usarse en Florida si no ha sido archivado y aprobado por la Oficina de Regulación de Seguros.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10097,7 +10097,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Descuentos."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Ofrecer entradas a un evento a cambio de comprar la póliza, si ese incentivo no está en el contrato, es descuento o rebating. No es coerción, porque no hay amenaza, ni conmutación.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10112,7 +10112,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Descuentos."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Añadir coberturas y cobrarlas sin el conocimiento ni el consentimiento del cliente es sliding, o distorsión de la cobertura. El cliente termina pagando algo que no pidió.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10127,7 +10127,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Agencia de Protección al Consumidor"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Las asociaciones de garantía, en Florida la FLAHIGA para vida y salud, protegen a dueños, asegurados y beneficiarios cuando la aseguradora no puede cumplir por deterioro financiero.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10142,7 +10142,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Titular del certificado"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "El empleado aceptado en un plan grupal es titular del certificado. El dueño de la póliza es el empleador o patrocinador del grupo.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10157,7 +10157,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Asegurador."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Todos los anuncios de seguros son responsabilidad del asegurador. La compañía responde por la publicidad de sus productos, aunque la prepare un agente o una agencia.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10172,7 +10172,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Asociación recíproca"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "La sociedad fraternal no es una compañía de seguros ordinaria: es una organización que ofrece seguro a los miembros de una logia u organización religiosa o afín.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10187,7 +10187,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "6%"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Si el asegurado muere durante el período de gracia, la aseguradora puede descontar la prima vencida y cobrar mora de hasta 8% en Florida. El 10% es el máximo del préstamo de póliza.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10202,7 +10202,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "La cláusula de derroche."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La cláusula de derroche protege el producto de la póliza frente a los acreedores después de la muerte del asegurado. El dinero no puede embargarse ni usarse como garantía de deuda.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10217,7 +10217,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Personal"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Vender una póliza a la hermana es negocio controlado, porque la familia inmediata entra en esa categoría. Es legal mientras el negocio controlado no supere el 50% del total.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10232,7 +10232,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Ocultación"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Retener información material que sería crucial para la suscripción es ocultación. El hecho material es cualquier dato que cambiaría la decisión de emitir o mantener el contrato.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10247,7 +10247,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Ilegal"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Publicar folletos intimidantes contra la competencia para eliminarla y crear un monopolio es ilegal. El boicot, la coerción y la intimidación que restringen el comercio están prohibidos.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10277,7 +10277,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "El agente debe involucrar a su supervisor en la transacción."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "El productor de reemplazo debe entregar al solicitante el aviso concerniente al reemplazo. Ese aviso se firma y se acompaña de la lista de pólizas afectadas.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10292,7 +10292,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Mezclando las primas que se recogen de los asegurados con los fondos personales del agente."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "La responsabilidad fiduciaria consiste en manejar los fondos del asegurador en calidad de confianza. Mezclar las primas con fondos personales es precisamente la violación de ese deber.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10307,7 +10307,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Un productor no está obligado a tener una cita con una aseguradora."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Un productor puede tener varios nombramientos a la vez, uno por cada aseguradora que represente. Un solo nombramiento no cubre a todas las compañías.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10337,7 +10337,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "La reclamación solo se podrá pagar al patrimonio del asegurado."
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Si el asegurado muere durante el período de conversión y antes de que la póliza individual entre en vigor, el reclamo se paga según la póliza de grupo. La cobertura grupal sigue vigente durante esos 31 días.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10352,7 +10352,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Una persona que crea anuncios de seguro"
     ],
     "correctIndex": 1,
-    "explanation": null,
+    "explanation": "Quien negocia contratos de seguro debe tener licencia de productor. Tomar recados de reclamos, administrar beneficios de empleados o crear anuncios no es negociar contratos.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10367,7 +10367,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "La Oficina de Regulación de Seguros"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "El Director Financiero supervisa el Departamento de Servicios Financieros y, con ello, las divisiones y oficinas de ese departamento. La OIR y la OFR dependen de la Comisión de Servicios Financieros.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10382,7 +10382,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "30 días"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "En Florida, las pólizas de vida de grupo deben dar un período de gracia de 31 días para cualquier prima posterior a la primera. Durante ese plazo la cobertura por muerte continúa.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10397,7 +10397,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Ajeno."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Una aseguradora constituida bajo las leyes de otro país es ajena, o extranjera, cuando hace negocios en Florida. Foránea sería la de otro estado de EE.UU.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10412,7 +10412,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Mantener una copia de la Notificación sobre el Reemplazo y todas las propuestas de venta utilizadas durante al menos 5 años."
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "La reemplazante debe dar la Guía del Comprador y el resumen, exigir el aviso con la solicitud y enviarlo a la aseguradora existente. Conserva esos archivos 3 años, no 5; por eso es incorrecto decir que debe guardarlos al menos 5 años.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10427,7 +10427,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "12%"
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "En Florida, una anualidad vendida a un consumidor de 65 años o más no puede tener un cargo de rescate mayor del 10%. Ese cargo debe desaparecer a más tardar en 10 años.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10442,7 +10442,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Discriminar en los beneficios y las coberturas sobre la base de los hábitos y estilo de vida del asegurado"
     ],
     "correctIndex": 3,
-    "explanation": null,
+    "explanation": "Diferenciar beneficios o coberturas según hábitos y estilo de vida, como el tabaquismo, no es discriminación injusta, porque esos factores sí afectan el riesgo. La raza, el estado civil o la identidad de género no pueden usarse para ese trato desigual.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10457,7 +10457,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "La compañía demandará al asegurado por cometer fraude."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "La ocultación exige callar a sabiendas un hecho material. Como el solicitante es competente pero no recuerda ese episodio por la lesión, la omisión no fue intencional y lo más probable es que la póliza no se vea afectada.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10472,7 +10472,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Principio de contabilidad aceptado."
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "La regla de no mezclar el dinero de seguros con los fondos propios del agente se llama responsabilidad fiduciaria. Las primas son fondos en fideicomiso.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10487,7 +10487,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Calificado."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Si la aseguradora cumple los requisitos financieros del estado y se le aprueba para operar, se considera autorizada. Eso implica tener certificado de autoridad.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10502,7 +10502,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "Mala-representación."
     ],
     "correctIndex": 0,
-    "explanation": null,
+    "explanation": "Aconsejar sustituir una póliza solo para ganar comisión es churning. Si además hay engaño para cambiar de compañía, se habla de conmutación o twisting.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
@@ -10517,7 +10517,7 @@ export const SEED_FLASHCARDS: SeedFlashcard[] = [
       "La persona debe ser mentalmente competente para entender el contrato. C LAVE DE RESPUESTAS Respuestas para comparar"
     ],
     "correctIndex": 2,
-    "explanation": null,
+    "explanation": "Una parte competente debe ser mayor de edad, estar mentalmente capacitada y no estar bajo los efectos de alcohol o drogas. Haber terminado la educación secundaria no es un requisito de capacidad contractual.",
     "source": "Examen General (examen_general)",
     "categoryName": "Examen General"
   },
