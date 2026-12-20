@@ -4,7 +4,6 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
-import { Trophy, Target, BookOpen, TrendingUp } from "lucide-react";
 import type { QuizAttempt, Category } from "@shared/schema";
 
 export default function ProgressPage() {
@@ -40,7 +39,7 @@ export default function ProgressPage() {
   return (
     <div className="h-full">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8">
-        <h1 className="text-xl font-semibold tracking-tight mb-1" data-testid="text-progress-title">Mi progreso</h1>
+        <h1 className="text-2xl font-semibold tracking-tight mb-1" data-testid="text-progress-title">Mi progreso</h1>
         <p className="text-sm text-muted-foreground mb-6" data-testid="text-progress-subtitle">Resumen de tu estudio y resultados de quizzes.</p>
 
         {isLoading ? (
@@ -56,48 +55,20 @@ export default function ProgressPage() {
           <>
             <div className="grid grid-cols-2 gap-3 mb-8">
               <Card className="p-5">
-                <div className="flex items-center gap-3 flex-wrap">
-                  <div className="w-10 h-10 rounded-md bg-blue-500/10 flex items-center justify-center flex-shrink-0">
-                    <BookOpen className="w-5 h-5 text-blue-500" />
-                  </div>
-                  <div>
-                    <p className="text-2xl font-bold" data-testid="text-progress-studied">{stats?.totalStudied || 0}</p>
-                    <p className="text-xs text-muted-foreground">Estudiadas</p>
-                  </div>
-                </div>
+                <p className="text-2xl font-semibold tabular-nums" data-testid="text-progress-studied">{stats?.totalStudied || 0}</p>
+                <p className="text-xs text-muted-foreground mt-1">Estudiadas</p>
               </Card>
               <Card className="p-5">
-                <div className="flex items-center gap-3 flex-wrap">
-                  <div className="w-10 h-10 rounded-md bg-emerald-500/10 flex items-center justify-center flex-shrink-0">
-                    <Target className="w-5 h-5 text-emerald-500" />
-                  </div>
-                  <div>
-                    <p className="text-2xl font-bold" data-testid="text-progress-known">{stats?.knownCards || 0}</p>
-                    <p className="text-xs text-muted-foreground">Dominadas</p>
-                  </div>
-                </div>
+                <p className="text-2xl font-semibold tabular-nums" data-testid="text-progress-known">{stats?.knownCards || 0}</p>
+                <p className="text-xs text-muted-foreground mt-1">Dominadas</p>
               </Card>
               <Card className="p-5">
-                <div className="flex items-center gap-3 flex-wrap">
-                  <div className="w-10 h-10 rounded-md bg-violet-500/10 flex items-center justify-center flex-shrink-0">
-                    <Trophy className="w-5 h-5 text-violet-500" />
-                  </div>
-                  <div>
-                    <p className="text-2xl font-bold" data-testid="text-progress-quizzes">{stats?.totalQuizzes || 0}</p>
-                    <p className="text-xs text-muted-foreground">Quizzes</p>
-                  </div>
-                </div>
+                <p className="text-2xl font-semibold tabular-nums" data-testid="text-progress-quizzes">{stats?.totalQuizzes || 0}</p>
+                <p className="text-xs text-muted-foreground mt-1">Quizzes</p>
               </Card>
               <Card className="p-5">
-                <div className="flex items-center gap-3 flex-wrap">
-                  <div className="w-10 h-10 rounded-md bg-amber-500/10 flex items-center justify-center flex-shrink-0">
-                    <TrendingUp className="w-5 h-5 text-amber-500" />
-                  </div>
-                  <div>
-                    <p className="text-2xl font-bold" data-testid="text-progress-average">{averageScore}%</p>
-                    <p className="text-xs text-muted-foreground">Promedio</p>
-                  </div>
-                </div>
+                <p className="text-2xl font-semibold tabular-nums" data-testid="text-progress-average">{averageScore}%</p>
+                <p className="text-xs text-muted-foreground mt-1">Promedio</p>
               </Card>
             </div>
 
@@ -105,7 +76,6 @@ export default function ProgressPage() {
 
             {!attempts || attempts.length === 0 ? (
               <Card className="p-8 text-center">
-                <Trophy className="w-10 h-10 text-muted-foreground/30 mx-auto mb-3" />
                 <p className="text-muted-foreground text-sm" data-testid="text-no-quizzes">
                   Aún no has completado ningún quiz.
                 </p>
@@ -116,7 +86,7 @@ export default function ProgressPage() {
                 </Link>
               </Card>
             ) : (
-              <div className="space-y-2.5">
+              <div className="space-y-2">
                 {attempts.map((attempt) => {
                   const score = Math.round((attempt.correctAnswers / attempt.totalQuestions) * 100);
                   const passed = score >= 70;
@@ -128,7 +98,7 @@ export default function ProgressPage() {
                           <p className="text-xs text-muted-foreground mt-0.5" data-testid={`text-attempt-detail-${attempt.id}`}>
                             {attempt.correctAnswers}/{attempt.totalQuestions} correctas
                             {attempt.completedAt && (
-                              <> &middot; {new Date(attempt.completedAt).toLocaleDateString("es-US", { month: "short", day: "numeric" })}</>
+                              <> · {new Date(attempt.completedAt).toLocaleDateString("es-US", { month: "short", day: "numeric" })}</>
                             )}
                           </p>
                         </div>

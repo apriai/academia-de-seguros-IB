@@ -86,9 +86,28 @@ export async function registerRoutes(
     res.json(cards);
   });
 
+  app.get("/api/flashcards", async (_req, res) => {
+    const cards = await storage.getAllFlashcards();
+    res.json(cards);
+  });
+
+  app.get("/api/search", async (req, res) => {
+    const query = typeof req.query.q === "string" ? req.query.q.trim() : "";
+    if (query.length < 2) {
+      return res.json([]);
+    }
+    const results = await storage.searchFlashcards(query, 30);
+    res.json(results);
+  });
+
   app.get("/api/stats", async (_req, res) => {
     const stats = await storage.getStats();
     res.json(stats);
+  });
+
+  app.get("/api/progress", async (_req, res) => {
+    const progress = await storage.getStudyProgress();
+    res.json(progress);
   });
 
   app.post("/api/progress", async (req, res) => {
@@ -147,8 +166,17 @@ export async function registerRoutes(
     res.json(resources);
   });
 
+  app.get("/api/knowledge-base/resources", async (_req, res) => {
+    const resources = await storage.getKnowledgeBaseResources();
+    res.json(resources);
+  });
+
   app.get("/api/knowledge-base/:id", async (req, res) => {
-    const resource = await storage.getKnowledgeBaseResource(parseInt(req.params.id));
+    const id = Number(req.params.id);
+    if (!Number.isInteger(id) || id <= 0) {
+      return res.status(400).json({ error: "Invalid resource id" });
+    }
+    const resource = await storage.getKnowledgeBaseResource(id);
     if (!resource) return res.status(404).json({ error: "Resource not found" });
     res.json(resource);
   });
@@ -163,7 +191,11 @@ export async function registerRoutes(
   });
 
   app.delete("/api/knowledge-base/:id", requireAdmin, async (req, res) => {
-    await storage.deleteKnowledgeBaseResource(parseInt(String(req.params.id)));
+    const id = Number(req.params.id);
+    if (!Number.isInteger(id) || id <= 0) {
+      return res.status(400).json({ error: "Invalid resource id" });
+    }
+    await storage.deleteKnowledgeBaseResource(id);
     res.json({ success: true });
   });
 

@@ -79,7 +79,7 @@ export default function DocumentacionPage() {
     <div className="h-full overflow-y-auto">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8">
         <div className="mb-6">
-          <h1 className="text-xl font-semibold tracking-tight mb-1" data-testid="text-docs-title">Documentación</h1>
+          <h1 className="text-2xl font-semibold tracking-tight mb-1" data-testid="text-docs-title">Documentación</h1>
           <p className="text-sm text-muted-foreground" data-testid="text-docs-subtitle">
             Consulta y descarga materiales de estudio para preparar tu examen 2-14.
           </p>
