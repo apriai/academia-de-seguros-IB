@@ -37,8 +37,8 @@ export default function LoginPage() {
           <div className="w-14 h-14 rounded-md bg-primary flex items-center justify-center mx-auto mb-3">
             <Shield className="w-7 h-7 text-primary-foreground" />
           </div>
-          <h1 className="text-xl font-semibold tracking-tight" data-testid="text-login-title">CLOSERDIGITAL.PRO</h1>
-          <p className="text-sm text-muted-foreground mt-1">Licencia 2-14 - Examen de Seguros</p>
+          <h1 className="text-xl font-semibold tracking-tight" data-testid="text-login-title">Academia 2-14</h1>
+          <p className="text-sm text-muted-foreground mt-1">Licencia de seguros de vida · Florida</p>
         </div>
 
         <Card className="p-6">

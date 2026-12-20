@@ -9,6 +9,7 @@ export function ThemeToggle() {
     <Button
       size="icon"
       variant="ghost"
+      className="h-11 w-11"
       onClick={toggleTheme}
       data-testid="button-theme-toggle"
     >

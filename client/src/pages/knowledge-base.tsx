@@ -142,9 +142,9 @@ export default function KnowledgeBasePage() {
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8">
         <div className="flex items-start justify-between gap-4 flex-wrap mb-6">
           <div>
-            <h1 className="text-xl font-semibold tracking-tight mb-1" data-testid="text-kb-title">Knowledge Base</h1>
+            <h1 className="text-2xl font-semibold tracking-tight mb-1" data-testid="text-kb-title">Base de conocimiento</h1>
             <p className="text-sm text-muted-foreground" data-testid="text-kb-subtitle">
-              Descarga materiales de estudio para preparar tu examen 2-14.
+              Administra y descarga materiales de estudio para el examen 2-14.
             </p>
           </div>
           <Button onClick={() => setShowUpload(!showUpload)} data-testid="button-toggle-upload">
