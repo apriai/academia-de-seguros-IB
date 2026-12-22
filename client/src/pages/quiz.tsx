@@ -36,7 +36,7 @@ function fireConfetti() {
     particleCount: 28,
     spread: 50,
     origin: { y: 0.75 },
-    colors: ["#0A0A0A", "#A3A3A3"],
+    colors: ["#3b6fd8", "#94a3b8"],
   });
 }
 

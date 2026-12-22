@@ -19,15 +19,15 @@
   --sidebar: 0 0% 100%;
   --sidebar-foreground: 0 0% 4%;
   --sidebar-border: 0 0% 92%;
-  --sidebar-primary: 0 0% 4%;
+  --sidebar-primary: 221 70% 42%;
   --sidebar-primary-foreground: 0 0% 100%;
   --sidebar-accent: 240 6% 96%;
   --sidebar-accent-foreground: 0 0% 4%;
-  --sidebar-ring: 0 0% 4%;
+  --sidebar-ring: 221 70% 42%;
   --popover: 0 0% 100%;
   --popover-foreground: 0 0% 4%;
   --popover-border: 0 0% 92%;
-  --primary: 0 0% 4%;
+  --primary: 221 70% 42%;
   --primary-foreground: 0 0% 100%;
   --secondary: 240 6% 97%;
   --secondary-foreground: 0 0% 4%;
@@ -38,8 +38,8 @@
   --destructive: 350 42% 42%;
   --destructive-foreground: 0 0% 100%;
   --input: 0 0% 90%;
-  --ring: 0 0% 4%;
-  --chart-1: 0 0% 8%;
+  --ring: 221 70% 42%;
+  --chart-1: 221 70% 42%;
   --chart-2: 0 0% 28%;
   --chart-3: 0 0% 46%;
   --chart-4: 0 0% 64%;
@@ -104,16 +104,16 @@
   --sidebar: 240 10% 4%;
   --sidebar-foreground: 0 0% 98%;
   --sidebar-border: 240 4% 16%;
-  --sidebar-primary: 0 0% 98%;
-  --sidebar-primary-foreground: 240 10% 4%;
+  --sidebar-primary: 217 80% 62%;
+  --sidebar-primary-foreground: 0 0% 100%;
   --sidebar-accent: 240 5% 12%;
   --sidebar-accent-foreground: 0 0% 98%;
-  --sidebar-ring: 0 0% 98%;
+  --sidebar-ring: 217 80% 62%;
   --popover: 240 6% 7%;
   --popover-foreground: 0 0% 98%;
   --popover-border: 240 4% 16%;
-  --primary: 0 0% 98%;
-  --primary-foreground: 240 10% 4%;
+  --primary: 217 80% 62%;
+  --primary-foreground: 0 0% 100%;
   --secondary: 240 5% 10%;
   --secondary-foreground: 0 0% 98%;
   --muted: 240 5% 11%;
@@ -123,8 +123,8 @@
   --destructive: 350 40% 68%;
   --destructive-foreground: 240 10% 4%;
   --input: 240 4% 18%;
-  --ring: 0 0% 98%;
-  --chart-1: 0 0% 98%;
+  --ring: 217 80% 62%;
+  --chart-1: 217 80% 62%;
   --chart-2: 0 0% 78%;
   --chart-3: 0 0% 62%;
   --chart-4: 0 0% 46%;
@@ -221,8 +221,8 @@
   }
 
   .choice.is-selected {
-    border-color: hsl(var(--foreground) / 0.8);
-    background: hsl(var(--foreground) / 0.04);
+    border-color: hsl(var(--primary));
+    background: hsl(var(--primary) / 0.08);
   }
 
   .choice.is-correct {
