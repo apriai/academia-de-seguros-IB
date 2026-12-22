@@ -34,7 +34,7 @@ export default function LoginPage() {
         className="w-full max-w-sm"
       >
         <div className="text-center mb-6">
-          <div className="mx-auto mb-4 grid h-12 w-12 place-items-center rounded-2xl bg-foreground text-background">
+          <div className="mx-auto mb-4 grid h-12 w-12 place-items-center rounded-2xl bg-primary text-primary-foreground">
             <Shield className="h-5 w-5" />
           </div>
           <h1 className="text-3xl font-semibold tracking-[-0.04em]" data-testid="text-login-title">Academia 2-14</h1>

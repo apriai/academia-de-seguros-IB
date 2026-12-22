@@ -398,7 +398,7 @@ export default function SimulacroPage() {
                   onClick={() => setCurrentIndex(index)}
                   className={`h-9 rounded-md border font-mono text-[11px] tabular-nums ${
                     index === currentIndex
-                      ? "border-foreground bg-foreground text-background"
+                      ? "border-primary bg-primary text-primary-foreground"
                       : answered
                         ? "bg-muted"
                         : "hover:bg-muted"

@@ -51,7 +51,7 @@ function NavPill({
         data-testid={testId}
         className={cn(
           "inline-flex items-center rounded-full px-3 text-[13px] tracking-[-0.01em] transition-colors",
-          active ? "bg-muted text-foreground" : "text-muted-foreground hover:text-foreground",
+          active ? "bg-primary/10 text-primary" : "text-muted-foreground hover:text-foreground",
           className,
         )}
       >
@@ -82,7 +82,7 @@ export function TopNav() {
       <div className="mx-auto flex h-full max-w-6xl items-center gap-3 px-4 sm:px-6">
         <Link href="/">
           <span className="flex items-center gap-2.5" data-testid="link-sidebar-home">
-            <span className="grid h-7 w-7 place-items-center rounded-lg bg-foreground text-[10px] font-semibold tracking-[-0.04em] text-background">
+            <span className="grid h-7 w-7 place-items-center rounded-lg bg-primary text-[10px] font-semibold tracking-[-0.04em] text-primary-foreground">
               14
             </span>
             <span className="text-sm font-semibold tracking-[-0.03em]">Academia 2-14</span>
