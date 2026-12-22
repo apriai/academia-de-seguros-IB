@@ -196,26 +196,26 @@ export default function SimulacroPage() {
 
   if (!questionCount) {
     return (
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8 space-y-6">
-        <div>
-          <Badge variant="secondary" className="mb-3">Simulacro Real 2-14</Badge>
-          <h1 className="text-2xl font-semibold tracking-tight" data-testid="text-simulacro-title">Examen cronometrado</h1>
-          <p className="text-sm text-muted-foreground mt-2 leading-relaxed">
-            Preguntas aleatorias del banco de Examen General. El umbral para aprobar es 70%. Durante el simulacro no se muestran las respuestas.
-          </p>
-        </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <Card className="p-5">
-            <h2 className="font-medium">50 preguntas</h2>
-            <p className="text-sm text-muted-foreground mt-1 mb-4">1 hora · práctica intermedia</p>
-            <Button className="w-full min-h-11" onClick={() => startExam(50)} data-testid="button-simulacro-50">
+      <div className="mx-auto max-w-2xl px-4 py-12 sm:px-6 sm:py-16">
+        <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-muted-foreground">Simulacro Real 2-14</p>
+        <h1 className="mt-4 text-4xl font-semibold tracking-[-0.04em] sm:text-5xl" data-testid="text-simulacro-title">
+          Examen cronometrado
+        </h1>
+        <p className="mt-4 max-w-lg text-sm leading-relaxed text-muted-foreground sm:text-base">
+          Preguntas aleatorias del banco de Examen General. El umbral para aprobar es 70%. Durante el simulacro no se muestran las respuestas.
+        </p>
+        <div className="mt-10 grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <Card className="p-6">
+            <p className="font-mono text-3xl font-medium tabular-nums tracking-[-0.04em]">50</p>
+            <p className="mt-2 text-sm text-muted-foreground">1 hora · práctica intermedia</p>
+            <Button className="mt-6 h-11 w-full rounded-full" onClick={() => startExam(50)} data-testid="button-simulacro-50">
               Comenzar 50
             </Button>
           </Card>
-          <Card className="p-5">
-            <h2 className="font-medium">100 preguntas</h2>
-            <p className="text-sm text-muted-foreground mt-1 mb-4">2 horas · simulación completa</p>
-            <Button className="w-full min-h-11" onClick={() => startExam(100)} data-testid="button-simulacro-100">
+          <Card className="p-6">
+            <p className="font-mono text-3xl font-medium tabular-nums tracking-[-0.04em]">100</p>
+            <p className="mt-2 text-sm text-muted-foreground">2 horas · simulación completa</p>
+            <Button variant="outline" className="mt-6 h-11 w-full rounded-full bg-background" onClick={() => startExam(100)} data-testid="button-simulacro-100">
               Comenzar 100
             </Button>
           </Card>
@@ -228,12 +228,12 @@ export default function SimulacroPage() {
     const score = questions.length ? Math.round((correctCount / questions.length) * 100) : 0;
     const passed = score >= 70;
     return (
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8 space-y-6">
+      <div className="mx-auto max-w-2xl space-y-8 px-4 py-12 sm:px-6">
         <Card className="p-6 sm:p-8" data-testid="card-simulacro-report">
-          <Badge variant={passed ? "default" : "secondary"} className="mb-3" data-testid="badge-simulacro-result">
+          <Badge className={passed ? "tone-pass border-transparent" : "tone-fail border-transparent"} data-testid="badge-simulacro-result">
             {passed ? "Aprobado" : "No aprobado"}
           </Badge>
-          <h1 className="text-3xl font-semibold tabular-nums" data-testid="text-simulacro-score">{score}%</h1>
+          <h1 className="mt-4 font-mono text-5xl font-medium tabular-nums tracking-[-0.04em]" data-testid="text-simulacro-score">{score}%</h1>
           <p className="text-sm text-muted-foreground mt-2">
             {correctCount} de {questions.length} correctas · meta 70%
           </p>
@@ -266,9 +266,9 @@ export default function SimulacroPage() {
               <Card key={question.flashcard.id} className="p-5" data-testid={`card-simulacro-review-${index}`}>
                 <div className="flex items-start justify-between gap-3 mb-2">
                   <p className="text-xs text-muted-foreground">Pregunta {index + 1}</p>
-                  <Badge variant={isCorrect ? "default" : "secondary"}>
-                    {selected === undefined ? "Sin responder" : isCorrect ? "Correcta" : "Incorrecta"}
-                  </Badge>
+                <Badge className={selected === undefined ? "" : isCorrect ? "tone-pass border-transparent" : "tone-fail border-transparent"} variant={selected === undefined ? "secondary" : "outline"}>
+                  {selected === undefined ? "Sin responder" : isCorrect ? "Correcta" : "Incorrecta"}
+                </Badge>
                 </div>
                 <p className="text-sm font-medium leading-relaxed">{question.flashcard.question}</p>
                 <div className="mt-3 space-y-1.5">
@@ -290,9 +290,9 @@ export default function SimulacroPage() {
                   ))}
                 </div>
                 {(question.flashcard.explanation || question.flashcard.answer) && (
-                  <div className="mt-3 rounded-lg border bg-muted/40 p-3 text-sm leading-relaxed">
-                    <p className="font-medium mb-1">Explicación</p>
-                    <p className="text-muted-foreground">{question.flashcard.explanation || question.flashcard.answer}</p>
+                  <div className="mt-4 border-l border-foreground/20 pl-4 text-sm leading-relaxed">
+                    <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted-foreground">Explicación</p>
+                    <p className="mt-2 text-foreground/80">{question.flashcard.explanation || question.flashcard.answer}</p>
                   </div>
                 )}
               </Card>
@@ -304,121 +304,113 @@ export default function SimulacroPage() {
   }
 
   return (
-    <div className="h-full flex flex-col">
-      <div className="px-4 sm:px-6 py-4 border-b flex-shrink-0">
-        <div className="max-w-5xl mx-auto flex items-center justify-between gap-3 flex-wrap">
-          <div className="flex items-center gap-3">
-            <Button variant="ghost" size="icon" className="h-11 w-11" onClick={() => setQuestionCount(null)} data-testid="button-exit-simulacro">
-              <ArrowLeft className="w-4 h-4" />
-            </Button>
-            <div>
-              <h1 className="font-semibold text-sm">Simulacro Real 2-14</h1>
-              <p className="text-xs text-muted-foreground">Pregunta {currentIndex + 1} de {questions.length}</p>
-            </div>
-          </div>
-          <div className="flex items-center gap-2">
-            <Badge variant={remaining < 300 ? "destructive" : "secondary"} className="gap-1" data-testid="badge-simulacro-timer">
-              <Clock className="w-3 h-3" />
-              {formatTime(remaining)}
-            </Badge>
-            <Button className="min-h-11" onClick={submitExam} data-testid="button-submit-simulacro">Entregar</Button>
-          </div>
-        </div>
-      </div>
-
-      <div className="px-4 sm:px-6 pt-3">
-        <div className="max-w-5xl mx-auto">
-          <Progress value={(answeredCount / questions.length) * 100} className="h-1.5" />
-        </div>
-      </div>
-
-      <div className="flex-1 overflow-auto px-4 sm:px-6 py-6">
-        <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-[1fr_220px] gap-6">
+    <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex items-center gap-2">
+          <Button variant="ghost" size="icon" className="h-9 w-9" onClick={() => setQuestionCount(null)} data-testid="button-exit-simulacro">
+            <ArrowLeft className="h-4 w-4" />
+          </Button>
           <div>
-            <Card className="p-5 sm:p-6 mb-4">
-              <p className="text-xs text-muted-foreground mb-2">Pregunta</p>
-              <p className="font-medium text-base sm:text-lg leading-relaxed" data-testid="text-simulacro-question">
-                {currentQuestion?.flashcard.question}
-              </p>
-            </Card>
-            <div className="space-y-2">
-              {currentQuestion?.options.map((option, index) => {
-                const selected = answers[currentIndex] === index;
-                return (
-                  <button
-                    key={index}
-                    onClick={() => setAnswers((prev) => ({ ...prev, [currentIndex]: index }))}
-                    className={`w-full rounded-xl border px-4 py-3.5 text-left text-sm min-h-12 ${
-                      selected ? "border-primary bg-primary/5" : "hover:bg-accent/50"
-                    }`}
-                    data-testid={`button-simulacro-option-${index}`}
-                  >
-                    <div className="flex items-start gap-3">
-                      <span className="flex-shrink-0 w-6 h-6 rounded-md border flex items-center justify-center text-xs font-medium">
-                        {String.fromCharCode(65 + index)}
-                      </span>
-                      <span className="leading-relaxed">{option}</span>
-                    </div>
-                  </button>
-                );
-              })}
-            </div>
-            <div className="flex gap-2 mt-4">
-              <Button
-                variant="outline"
-                className="flex-1 min-h-11"
-                disabled={currentIndex === 0}
-                onClick={() => setCurrentIndex((index) => index - 1)}
-              >
-                Anterior
-              </Button>
-              <Button
-                className="flex-1 min-h-11"
-                disabled={currentIndex === questions.length - 1}
-                onClick={() => setCurrentIndex((index) => index + 1)}
-              >
-                Siguiente
-              </Button>
-            </div>
-            <div className="mt-4">
-              <KeyboardHints
-                items={[
-                  { keys: "1–4 / A–D", label: "elegir" },
-                  { keys: "← →", label: "navegar" },
-                ]}
-              />
-            </div>
+            <h1 className="text-sm font-semibold tracking-[-0.02em]">Simulacro Real 2-14</h1>
+            <p className="font-mono text-[11px] tabular-nums text-muted-foreground">
+              Pregunta {currentIndex + 1} de {questions.length}
+            </p>
           </div>
-
-          <Card className="p-4 h-fit">
-            <p className="text-xs text-muted-foreground mb-3">{answeredCount} respondidas</p>
-            <div className="grid grid-cols-5 gap-1.5">
-              {questions.map((_, index) => {
-                const answered = answers[index] !== undefined;
-                return (
-                  <button
-                    key={index}
-                    onClick={() => setCurrentIndex(index)}
-                    className={`h-10 rounded-md text-xs border ${
-                      index === currentIndex
-                        ? "border-primary bg-primary text-primary-foreground"
-                        : answered
-                          ? "bg-muted"
-                          : "hover:bg-accent"
-                    }`}
-                    data-testid={`button-simulacro-nav-${index}`}
-                  >
-                    {index + 1}
-                  </button>
-                );
-              })}
-            </div>
-            <div className="mt-3 flex items-center gap-3 text-[11px] text-muted-foreground">
-              <span className="inline-flex items-center gap-1"><span className="w-3 h-3 rounded-sm bg-muted border" /> respondida</span>
-              <span className="inline-flex items-center gap-1"><span className="w-3 h-3 rounded-sm border" /> pendiente</span>
-            </div>
-          </Card>
         </div>
+        <div className="flex items-center gap-2">
+          <span
+            className={`inline-flex h-8 items-center gap-1.5 rounded-full border px-3 font-mono text-xs tabular-nums ${remaining < 300 ? "tone-fail border-transparent" : ""}`}
+            data-testid="badge-simulacro-timer"
+          >
+            <Clock className="h-3 w-3" />
+            {formatTime(remaining)}
+          </span>
+          <Button className="h-8 min-h-0 rounded-full px-4 text-xs" onClick={submitExam} data-testid="button-submit-simulacro">
+            Entregar
+          </Button>
+        </div>
+      </div>
+
+      <Progress value={(answeredCount / questions.length) * 100} className="mt-5 h-0.5" />
+
+      <div className="grid grid-cols-1 gap-8 py-8 lg:grid-cols-[minmax(0,42rem)_220px]">
+        <div className="mx-auto w-full max-w-2xl lg:mx-0">
+          <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted-foreground">Pregunta</p>
+          <p className="mt-3 text-xl font-medium leading-snug tracking-[-0.03em] sm:text-2xl" data-testid="text-simulacro-question">
+            {currentQuestion?.flashcard.question}
+          </p>
+          <div className="mt-8 space-y-2">
+            {currentQuestion?.options.map((option, index) => {
+              const selected = answers[currentIndex] === index;
+              return (
+                <button
+                  key={index}
+                  onClick={() => setAnswers((prev) => ({ ...prev, [currentIndex]: index }))}
+                  className={`choice ${selected ? "is-selected" : ""}`}
+                  data-testid={`button-simulacro-option-${index}`}
+                >
+                  <div className="flex items-start gap-3">
+                    <span className="grid h-6 w-6 shrink-0 place-items-center rounded-md border font-mono text-[11px] tabular-nums">
+                      {String.fromCharCode(65 + index)}
+                    </span>
+                    <span className="leading-relaxed">{option}</span>
+                  </div>
+                </button>
+              );
+            })}
+          </div>
+          <div className="mt-4 flex gap-2">
+            <Button
+              variant="outline"
+              className="h-11 flex-1 rounded-full bg-background"
+              disabled={currentIndex === 0}
+              onClick={() => setCurrentIndex((index) => index - 1)}
+            >
+              Anterior
+            </Button>
+            <Button
+              className="h-11 flex-1 rounded-full"
+              disabled={currentIndex === questions.length - 1}
+              onClick={() => setCurrentIndex((index) => index + 1)}
+            >
+              Siguiente
+            </Button>
+          </div>
+          <div className="mt-4">
+            <KeyboardHints
+              items={[
+                { keys: "1–4", label: "elegir" },
+                { keys: "A–D", label: "opción" },
+                { keys: "← →", label: "navegar" },
+              ]}
+            />
+          </div>
+        </div>
+
+        <Card className="h-fit p-4">
+          <p className="mb-3 font-mono text-xs tabular-nums text-muted-foreground">{answeredCount} respondidas</p>
+          <div className="grid grid-cols-5 gap-1.5">
+            {questions.map((_, index) => {
+              const answered = answers[index] !== undefined;
+              return (
+                <button
+                  key={index}
+                  onClick={() => setCurrentIndex(index)}
+                  className={`h-9 rounded-md border font-mono text-[11px] tabular-nums ${
+                    index === currentIndex
+                      ? "border-foreground bg-foreground text-background"
+                      : answered
+                        ? "bg-muted"
+                        : "hover:bg-muted"
+                  }`}
+                  data-testid={`button-simulacro-nav-${index}`}
+                >
+                  {index + 1}
+                </button>
+              );
+            })}
+          </div>
+        </Card>
       </div>
     </div>
   );

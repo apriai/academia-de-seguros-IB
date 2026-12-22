@@ -139,11 +139,11 @@ export default function KnowledgeBasePage() {
 
   return (
     <div className="h-full overflow-y-auto">
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8">
-        <div className="flex items-start justify-between gap-4 flex-wrap mb-6">
+      <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16">
+        <div className="mb-8 flex flex-wrap items-start justify-between gap-4">
           <div>
-            <h1 className="text-2xl font-semibold tracking-tight mb-1" data-testid="text-kb-title">Base de conocimiento</h1>
-            <p className="text-sm text-muted-foreground" data-testid="text-kb-subtitle">
+            <h1 className="text-4xl font-semibold tracking-[-0.04em]" data-testid="text-kb-title">Base de conocimiento</h1>
+            <p className="mt-3 max-w-lg text-sm text-muted-foreground sm:text-base" data-testid="text-kb-subtitle">
               Administra y descarga materiales de estudio para el examen 2-14.
             </p>
           </div>
@@ -272,8 +272,8 @@ export default function KnowledgeBasePage() {
             {filteredResources.map((resource) => (
               <Card key={resource.id} className="p-4" data-testid={`card-kb-resource-${resource.id}`}>
                 <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-md bg-primary/10 flex items-center justify-center flex-shrink-0">
-                    <span className="text-xs font-bold text-primary">{getFileLabel(resource.fileType)}</span>
+                  <div className="grid h-10 w-10 flex-shrink-0 place-items-center rounded-xl border">
+                    <span className="font-mono text-[10px] font-medium tracking-tight">{getFileLabel(resource.fileType)}</span>
                   </div>
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2 flex-wrap">

@@ -2,7 +2,6 @@ import { Link, useParams, useSearch } from "wouter";
 import { useQuery, useMutation } from "@tanstack/react-query";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
 import { Progress } from "@/components/ui/progress";
 import { Skeleton } from "@/components/ui/skeleton";
 import { ArrowLeft, ChevronLeft, ChevronRight, RotateCcw, Check, X, Shuffle } from "lucide-react";
@@ -19,44 +18,47 @@ function CategoryList() {
   });
 
   return (
-    <div className="h-full">
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8">
-        <h1 className="text-2xl font-semibold tracking-tight mb-1" data-testid="text-study-title">Estudiar</h1>
-        <p className="text-sm text-muted-foreground mb-6" data-testid="text-study-subtitle">
-          Elige un capítulo para practicar con flashcards.
-        </p>
+    <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16">
+      <h1 className="text-4xl font-semibold tracking-[-0.04em]" data-testid="text-study-title">
+        Estudiar
+      </h1>
+      <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted-foreground sm:text-base" data-testid="text-study-subtitle">
+        Elige un capítulo para practicar con flashcards.
+      </p>
 
-        {isLoading ? (
-          <div className="space-y-3">
-            {[1, 2, 3, 4].map((i) => (
-              <Card key={i} className="p-5">
-                <Skeleton className="h-12 w-full" />
+      {isLoading ? (
+        <div className="mt-10 grid grid-cols-1 gap-3 md:grid-cols-2">
+          {[1, 2, 3, 4].map((i) => (
+            <Card key={i} className="p-6">
+              <Skeleton className="h-16 w-full" />
+            </Card>
+          ))}
+        </div>
+      ) : (
+        <div className="mt-10 grid grid-cols-1 gap-3 md:grid-cols-2">
+          {categories?.map((cat, index) => (
+            <Link key={cat.id} href={`/study/${cat.id}`}>
+              <Card
+                className="cursor-pointer p-5 transition-colors hover:bg-muted/60 sm:p-6"
+                data-testid={`card-study-category-${cat.id}`}
+              >
+                <div className="flex items-start justify-between gap-4">
+                  <span className="font-mono text-2xl tabular-nums tracking-[-0.04em] text-foreground/15">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <span className="font-mono text-xs tabular-nums text-muted-foreground" data-testid={`badge-card-count-${cat.id}`}>
+                    {cat.cardCount}
+                  </span>
+                </div>
+                <h3 className="mt-4 text-base font-semibold tracking-[-0.02em]" data-testid={`text-study-cat-name-${cat.id}`}>
+                  {cat.name}
+                </h3>
+                <p className="mt-1.5 line-clamp-2 text-sm leading-relaxed text-muted-foreground">{cat.description}</p>
               </Card>
-            ))}
-          </div>
-        ) : (
-          <div className="space-y-2">
-            {categories?.map((cat) => (
-              <Link key={cat.id} href={`/study/${cat.id}`}>
-                <Card
-                  className="p-4 sm:p-5 cursor-pointer hover:bg-accent/40 transition-colors"
-                  data-testid={`card-study-category-${cat.id}`}
-                >
-                  <div className="flex items-center gap-3">
-                    <div className="flex-1 min-w-0">
-                      <h3 className="font-medium text-sm" data-testid={`text-study-cat-name-${cat.id}`}>{cat.name}</h3>
-                      <p className="text-xs text-muted-foreground mt-0.5 leading-relaxed">{cat.description}</p>
-                    </div>
-                    <Badge variant="secondary" className="flex-shrink-0" data-testid={`badge-card-count-${cat.id}`}>
-                      {cat.cardCount}
-                    </Badge>
-                  </div>
-                </Card>
-              </Link>
-            ))}
-          </div>
-        )}
-      </div>
+            </Link>
+          ))}
+        </div>
+      )}
     </div>
   );
 }
@@ -257,81 +259,78 @@ function FlashcardStudy({ categoryId }: { categoryId: string }) {
   }
 
   return (
-    <div className="h-full flex flex-col">
-      <div className="px-4 sm:px-6 py-4 border-b flex-shrink-0">
-        <div className="max-w-3xl mx-auto flex items-center justify-between gap-4 flex-wrap">
-          <div className="flex items-center gap-3">
-            <Link href="/study">
-              <Button variant="ghost" size="icon" className="h-11 w-11" data-testid="button-back-categories">
-                <ArrowLeft className="w-4 h-4" />
-              </Button>
-            </Link>
-            <div>
-              <h1 className="font-semibold text-sm leading-tight" data-testid="text-study-category-name">{category?.name}</h1>
-              <p className="text-xs text-muted-foreground" data-testid="text-card-position">{currentIndex + 1} / {total}</p>
-            </div>
-          </div>
-          <div className="flex items-center gap-1">
-            <Button variant="ghost" size="icon" className="h-11 w-11" onClick={handleShuffle} data-testid="button-shuffle">
-              <Shuffle className="w-4 h-4" />
+    <div className="mx-auto flex min-h-[calc(100vh-3.625rem)] max-w-2xl flex-col px-4 py-8 sm:px-6 sm:py-12">
+      <div className="flex items-center justify-between gap-3">
+        <div className="flex min-w-0 items-center gap-2">
+          <Link href="/study">
+            <Button variant="ghost" size="icon" className="h-9 w-9" data-testid="button-back-categories">
+              <ArrowLeft className="h-4 w-4" />
             </Button>
-            <Button variant="ghost" size="icon" className="h-11 w-11" onClick={handleReset} data-testid="button-reset">
-              <RotateCcw className="w-4 h-4" />
-            </Button>
+          </Link>
+          <div className="min-w-0">
+            <h1 className="truncate text-sm font-semibold tracking-[-0.02em]" data-testid="text-study-category-name">
+              {category?.name}
+            </h1>
+            <p className="font-mono text-[11px] tabular-nums text-muted-foreground" data-testid="text-card-position">
+              {currentIndex + 1} / {total}
+            </p>
           </div>
+        </div>
+        <div className="flex items-center gap-1">
+          <Button variant="ghost" size="icon" className="h-9 w-9" onClick={handleShuffle} data-testid="button-shuffle">
+            <Shuffle className="h-4 w-4" />
+          </Button>
+          <Button variant="ghost" size="icon" className="h-9 w-9" onClick={handleReset} data-testid="button-reset">
+            <RotateCcw className="h-4 w-4" />
+          </Button>
         </div>
       </div>
 
-      <div className="px-4 sm:px-6 pt-3">
-        <div className="max-w-3xl mx-auto space-y-2">
-          <Progress value={progress} className="h-1.5" data-testid="progress-study" />
-          <div className="flex items-center justify-between gap-4">
-            <span className="text-xs text-muted-foreground" data-testid="text-known-count">
-              {knownCards.size} conocidas
-            </span>
-            <span className="text-xs text-muted-foreground" data-testid="text-unknown-count">
-              {unknownCards.size} por repasar
-            </span>
-          </div>
+      <div className="mt-5 space-y-2">
+        <Progress value={progress} className="h-0.5" data-testid="progress-study" />
+        <div className="flex items-center justify-between gap-4 text-[11px] text-muted-foreground">
+          <span className="font-mono tabular-nums" data-testid="text-known-count">
+            {knownCards.size} conocidas
+          </span>
+          <span className="font-mono tabular-nums" data-testid="text-unknown-count">
+            {unknownCards.size} por repasar
+          </span>
         </div>
       </div>
 
-      <div className="flex-1 flex items-center justify-center px-4 sm:px-6 py-6">
-        <div className="w-full max-w-lg">
-          <div
-            className="relative w-full cursor-pointer"
-            onClick={handleFlip}
-            data-testid="flashcard-container"
-          >
+      <div className="flex flex-1 items-center py-8">
+        <div className="w-full">
+          <div className="relative w-full cursor-pointer [perspective:1400px]" onClick={handleFlip} data-testid="flashcard-container">
             <AnimatePresence mode="wait">
               <motion.div
                 key={`${currentCard?.id}-${isFlipped}`}
-                initial={{ opacity: 0, y: 8 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -8 }}
-                transition={{ duration: 0.18 }}
+                initial={{ rotateY: 78, opacity: 0 }}
+                animate={{ rotateY: 0, opacity: 1 }}
+                exit={{ rotateY: -78, opacity: 0 }}
+                transition={{ type: "spring", stiffness: 260, damping: 26, mass: 0.75 }}
+                style={{ transformPerspective: 1400 }}
               >
-                <Card className="p-6 sm:p-8 min-h-[280px] flex flex-col items-center justify-center text-center">
-                  <Badge variant="secondary" className="mb-4" data-testid="badge-card-side">
+                <Card className="flex min-h-[320px] flex-col items-center justify-center px-7 py-10 text-center sm:px-10">
+                  <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted-foreground" data-testid="badge-card-side">
                     {isFlipped ? "Respuesta" : "Pregunta"}
-                  </Badge>
+                  </p>
                   <p
-                    className="text-base sm:text-lg leading-relaxed font-medium"
+                    className="mt-5 text-xl font-medium leading-snug tracking-[-0.03em] sm:text-2xl"
                     data-testid={isFlipped ? "text-answer" : "text-question"}
                   >
                     {isFlipped ? currentCard?.answer : currentCard?.question}
                   </p>
                   {!isFlipped && currentCard?.hint && (
-                    <p className="text-xs text-muted-foreground mt-4" data-testid="text-hint">
+                    <p className="mt-5 max-w-md text-sm text-muted-foreground" data-testid="text-hint">
                       Pista: {currentCard.hint}
                     </p>
                   )}
                   {isFlipped && currentCard?.explanation && (
-                    <p className="text-sm text-muted-foreground mt-4 leading-relaxed max-w-lg" data-testid="text-study-explanation">
+                    <p className="mt-6 max-w-md border-l border-foreground/15 pl-4 text-left text-sm leading-relaxed text-muted-foreground" data-testid="text-study-explanation">
                       {currentCard.explanation}
                     </p>
                   )}
-                  <p className="text-xs text-muted-foreground mt-6" data-testid="text-flip-instruction">
+                  <p className="mt-8 text-xs text-muted-foreground" data-testid="text-flip-instruction">
                     {isFlipped ? "Toca para ver la pregunta" : "Toca para ver la respuesta"}
                   </p>
                 </Card>
@@ -339,52 +338,58 @@ function FlashcardStudy({ categoryId }: { categoryId: string }) {
             </AnimatePresence>
           </div>
 
-          <div className="flex items-center justify-center gap-2 mt-6">
+          <div className="mt-6 flex items-center justify-center gap-2">
             <Button
               variant="ghost"
               size="icon"
               className="h-11 w-11"
-              onClick={goPrev}
+              onClick={(event) => {
+                event.stopPropagation();
+                goPrev();
+              }}
               disabled={currentIndex === 0}
               data-testid="button-prev-card"
             >
-              <ChevronLeft className="w-5 h-5" />
+              <ChevronLeft className="h-5 w-5" />
             </Button>
             <Button
               variant="outline"
               onClick={handleUnknown}
-              className="flex-1 max-w-[150px] min-h-11"
+              className="h-11 min-h-11 max-w-[150px] flex-1 rounded-full"
               data-testid="button-unknown"
             >
-              <X className="w-4 h-4" />
+              <X className="h-4 w-4" />
               Repasar
             </Button>
             <Button
-              variant="outline"
               onClick={handleKnown}
-              className="flex-1 max-w-[150px] min-h-11"
+              className="h-11 min-h-11 max-w-[150px] flex-1 rounded-full"
               data-testid="button-known"
             >
-              <Check className="w-4 h-4" />
+              <Check className="h-4 w-4" />
               Conozco
             </Button>
             <Button
               variant="ghost"
               size="icon"
               className="h-11 w-11"
-              onClick={goNext}
+              onClick={(event) => {
+                event.stopPropagation();
+                goNext();
+              }}
               disabled={currentIndex === total - 1}
               data-testid="button-next-card"
             >
-              <ChevronRight className="w-5 h-5" />
+              <ChevronRight className="h-5 w-5" />
             </Button>
           </div>
 
-          <div className="mt-5 flex justify-center">
+          <div className="mt-6 flex justify-center">
             <KeyboardHints
               items={[
                 { keys: "Espacio", label: "voltear" },
-                { keys: "← →", label: "navegar" },
+                { keys: "←", label: "anterior" },
+                { keys: "→", label: "siguiente" },
                 { keys: "1", label: "repasar" },
                 { keys: "2", label: "conozco" },
               ]}

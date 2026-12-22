@@ -12,7 +12,6 @@ import {
 } from "@/components/ui/command";
 import { Button } from "@/components/ui/button";
 import type { Category, Flashcard } from "@shared/schema";
-import { Kbd } from "@/components/keyboard-hint";
 
 type SearchCard = Flashcard & { categoryName?: string };
 
@@ -72,15 +71,14 @@ export function SearchDialog() {
     <>
       <Button
         variant="outline"
-        className="h-11 gap-2 px-3 text-muted-foreground"
+        className="h-8 min-h-0 gap-2 rounded-full px-3 text-xs text-muted-foreground"
         onClick={() => setOpen(true)}
         data-testid="button-open-search"
       >
-        <Search className="w-4 h-4" />
+        <Search className="h-3.5 w-3.5" />
         <span className="hidden sm:inline">Buscar</span>
-        <span className="hidden md:inline-flex items-center gap-1">
-          <Kbd>{typeof navigator !== "undefined" && /Mac|iPhone|iPad/.test(navigator.platform) ? "⌘" : "Ctrl"}</Kbd>
-          <Kbd>K</Kbd>
+        <span className="hidden font-mono text-[10px] tracking-tight md:inline">
+          {typeof navigator !== "undefined" && /Mac|iPhone|iPad/.test(navigator.platform) ? "⌘K" : "Ctrl K"}
         </span>
       </Button>
       <CommandDialog open={open} onOpenChange={setOpen}>
