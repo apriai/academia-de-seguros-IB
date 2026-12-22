@@ -37,10 +37,10 @@ export default function ProgressPage() {
     : 0;
 
   return (
-    <div className="h-full">
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8">
-        <h1 className="text-2xl font-semibold tracking-tight mb-1" data-testid="text-progress-title">Mi progreso</h1>
-        <p className="text-sm text-muted-foreground mb-6" data-testid="text-progress-subtitle">Resumen de tu estudio y resultados de quizzes.</p>
+    <div>
+      <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16">
+        <h1 className="text-4xl font-semibold tracking-[-0.04em]" data-testid="text-progress-title">Progreso</h1>
+        <p className="mt-3 max-w-lg text-sm text-muted-foreground sm:text-base" data-testid="text-progress-subtitle">Resumen de tu estudio y resultados de quizzes.</p>
 
         {isLoading ? (
           <div className="space-y-4">
@@ -55,20 +55,20 @@ export default function ProgressPage() {
           <>
             <div className="grid grid-cols-2 gap-3 mb-8">
               <Card className="p-5">
-                <p className="text-2xl font-semibold tabular-nums" data-testid="text-progress-studied">{stats?.totalStudied || 0}</p>
-                <p className="text-xs text-muted-foreground mt-1">Estudiadas</p>
+                <p className="font-mono text-4xl font-medium tabular-nums tracking-[-0.04em]" data-testid="text-progress-studied">{stats?.totalStudied || 0}</p>
+                <p className="mt-2 text-xs text-muted-foreground">Estudiadas</p>
               </Card>
               <Card className="p-5">
-                <p className="text-2xl font-semibold tabular-nums" data-testid="text-progress-known">{stats?.knownCards || 0}</p>
-                <p className="text-xs text-muted-foreground mt-1">Dominadas</p>
+                <p className="font-mono text-4xl font-medium tabular-nums tracking-[-0.04em]" data-testid="text-progress-known">{stats?.knownCards || 0}</p>
+                <p className="mt-2 text-xs text-muted-foreground">Dominadas</p>
               </Card>
               <Card className="p-5">
-                <p className="text-2xl font-semibold tabular-nums" data-testid="text-progress-quizzes">{stats?.totalQuizzes || 0}</p>
-                <p className="text-xs text-muted-foreground mt-1">Quizzes</p>
+                <p className="font-mono text-4xl font-medium tabular-nums tracking-[-0.04em]" data-testid="text-progress-quizzes">{stats?.totalQuizzes || 0}</p>
+                <p className="mt-2 text-xs text-muted-foreground">Quizzes</p>
               </Card>
               <Card className="p-5">
-                <p className="text-2xl font-semibold tabular-nums" data-testid="text-progress-average">{averageScore}%</p>
-                <p className="text-xs text-muted-foreground mt-1">Promedio</p>
+                <p className="font-mono text-4xl font-medium tabular-nums tracking-[-0.04em]" data-testid="text-progress-average">{averageScore}%</p>
+                <p className="mt-2 text-xs text-muted-foreground">Promedio</p>
               </Card>
             </div>
 
@@ -102,7 +102,7 @@ export default function ProgressPage() {
                             )}
                           </p>
                         </div>
-                        <Badge variant={passed ? "default" : "secondary"} data-testid={`badge-attempt-score-${attempt.id}`}>
+                        <Badge className={`font-mono tabular-nums ${passed ? "tone-pass border-transparent" : "tone-fail border-transparent"}`} data-testid={`badge-attempt-score-${attempt.id}`}>
                           {score}%
                         </Badge>
                       </div>

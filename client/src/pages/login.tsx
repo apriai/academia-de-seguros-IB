@@ -34,10 +34,10 @@ export default function LoginPage() {
         className="w-full max-w-sm"
       >
         <div className="text-center mb-6">
-          <div className="w-14 h-14 rounded-md bg-primary flex items-center justify-center mx-auto mb-3">
-            <Shield className="w-7 h-7 text-primary-foreground" />
+          <div className="mx-auto mb-4 grid h-12 w-12 place-items-center rounded-2xl bg-foreground text-background">
+            <Shield className="h-5 w-5" />
           </div>
-          <h1 className="text-xl font-semibold tracking-tight" data-testid="text-login-title">Academia 2-14</h1>
+          <h1 className="text-3xl font-semibold tracking-[-0.04em]" data-testid="text-login-title">Academia 2-14</h1>
           <p className="text-sm text-muted-foreground mt-1">Licencia de seguros de vida · Florida</p>
         </div>
 
@@ -83,7 +83,7 @@ export default function LoginPage() {
 
             <Button
               type="submit"
-              className="w-full"
+              className="h-11 w-full rounded-full"
               disabled={!password.trim() || isSubmitting}
               data-testid="button-login-submit"
             >

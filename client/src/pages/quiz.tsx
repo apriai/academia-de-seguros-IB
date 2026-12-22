@@ -36,7 +36,7 @@ function fireConfetti() {
     particleCount: 28,
     spread: 50,
     origin: { y: 0.75 },
-    colors: ["#3b6fd8", "#94a3b8"],
+    colors: ["#0A0A0A", "#A3A3A3"],
   });
 }
 
@@ -46,57 +46,63 @@ function CategorySelect() {
   });
 
   return (
-    <div className="h-full">
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8">
-        <h1 className="text-2xl font-semibold tracking-tight mb-1" data-testid="text-quiz-title">Quizzes</h1>
-        <p className="text-sm text-muted-foreground mb-6" data-testid="text-quiz-subtitle">
-          Practica por capítulo o toma el simulacro cronometrado.
-        </p>
+    <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16">
+      <h1 className="text-4xl font-semibold tracking-[-0.04em]" data-testid="text-quiz-title">
+        Quizzes
+      </h1>
+      <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted-foreground sm:text-base" data-testid="text-quiz-subtitle">
+        Practica por capítulo o toma el simulacro cronometrado.
+      </p>
 
-        <Link href="/simulacro">
-          <Card className="p-5 mb-4 cursor-pointer hover:bg-accent/40 transition-colors" data-testid="card-quiz-simulacro">
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center">
-                <ClipboardCheck className="w-5 h-5" />
-              </div>
-              <div className="flex-1 min-w-0">
-                <h3 className="font-medium text-sm">Simulacro Real 2-14</h3>
-                <p className="text-xs text-muted-foreground mt-0.5">50 o 100 preguntas, tiempo límite y umbral de 70%.</p>
-              </div>
-              <Button size="sm" data-testid="button-open-simulacro">Abrir</Button>
+      <Link href="/simulacro">
+        <Card className="mt-10 cursor-pointer p-5 transition-colors hover:bg-muted/60 sm:p-6" data-testid="card-quiz-simulacro">
+          <div className="flex items-center gap-4">
+            <div className="grid h-10 w-10 place-items-center rounded-full border">
+              <ClipboardCheck className="h-4 w-4" />
             </div>
-          </Card>
-        </Link>
+            <div className="min-w-0 flex-1">
+              <h3 className="text-sm font-semibold tracking-[-0.02em]">Simulacro Real 2-14</h3>
+              <p className="mt-0.5 text-xs text-muted-foreground">50 o 100 preguntas, tiempo límite y umbral de 70%.</p>
+            </div>
+            <Button size="sm" data-testid="button-open-simulacro">
+              Abrir
+            </Button>
+          </div>
+        </Card>
+      </Link>
 
-        {isLoading ? (
-          <div className="space-y-3">
-            {[1, 2, 3].map((i) => (
-              <Card key={i} className="p-5"><Skeleton className="h-12 w-full" /></Card>
-            ))}
-          </div>
-        ) : (
-          <div className="space-y-2">
-            {categories?.map((cat) => (
-              <Link key={cat.id} href={`/quiz/${cat.id}`}>
-                <Card
-                  className="p-4 sm:p-5 cursor-pointer hover:bg-accent/40 transition-colors"
-                  data-testid={`card-quiz-category-${cat.id}`}
-                >
-                  <div className="flex items-center gap-3">
-                    <div className="flex-1 min-w-0">
-                      <h3 className="font-medium text-sm" data-testid={`text-quiz-cat-name-${cat.id}`}>{cat.name}</h3>
-                      <p className="text-xs text-muted-foreground mt-0.5">{cat.quizCount ?? cat.cardCount} preguntas</p>
-                    </div>
-                    <Button variant="outline" size="sm" data-testid={`button-start-quiz-${cat.id}`}>
-                      Iniciar
-                    </Button>
-                  </div>
-                </Card>
-              </Link>
-            ))}
-          </div>
-        )}
-      </div>
+      {isLoading ? (
+        <div className="mt-3 space-y-3">
+          {[1, 2, 3].map((i) => (
+            <Card key={i} className="p-5">
+              <Skeleton className="h-12 w-full" />
+            </Card>
+          ))}
+        </div>
+      ) : (
+        <div className="mt-3 divide-y overflow-hidden rounded-2xl border">
+          {categories?.map((cat) => (
+            <Link key={cat.id} href={`/quiz/${cat.id}`}>
+              <div
+                className="flex items-center gap-4 bg-card px-5 py-4 transition-colors hover:bg-muted/50"
+                data-testid={`card-quiz-category-${cat.id}`}
+              >
+                <div className="min-w-0 flex-1">
+                  <h3 className="text-sm font-medium" data-testid={`text-quiz-cat-name-${cat.id}`}>
+                    {cat.name}
+                  </h3>
+                  <p className="mt-0.5 font-mono text-xs tabular-nums text-muted-foreground">
+                    {cat.quizCount ?? cat.cardCount} preguntas
+                  </p>
+                </div>
+                <Button variant="outline" size="sm" className="bg-background" data-testid={`button-start-quiz-${cat.id}`}>
+                  Iniciar
+                </Button>
+              </div>
+            </Link>
+          ))}
+        </div>
+      )}
     </div>
   );
 }
@@ -379,47 +385,42 @@ function QuizSession({ categoryId }: { categoryId: string }) {
   if (sessionLength === null) {
     const lengths = [10, 20, 50].filter((n) => n < quizPool.length);
     return (
-      <div className="h-full">
-        <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8">
-          <div className="flex items-center gap-3 mb-6">
-            <Link href="/quiz">
-              <Button variant="ghost" size="icon" data-testid="button-back-quiz-setup">
-                <ArrowLeft className="w-4 h-4" />
-              </Button>
-            </Link>
-            <div>
-              <h1 className="font-semibold text-base" data-testid="text-quiz-setup-title">{category?.name || "Quiz"}</h1>
-              <p className="text-xs text-muted-foreground" data-testid="text-quiz-setup-count">
-                {quizPool.length} preguntas de opción múltiple disponibles
-              </p>
-            </div>
-          </div>
-          <Card className="p-6">
-            <h2 className="font-semibold text-sm mb-1">Elige la duración del quiz</h2>
-            <p className="text-sm text-muted-foreground mb-4">
-              Puedes practicar un bloque corto o usar el banco completo.
+      <div className="mx-auto max-w-2xl px-4 py-12 sm:px-6">
+        <div className="mb-8 flex items-center gap-2">
+          <Link href="/quiz">
+            <Button variant="ghost" size="icon" data-testid="button-back-quiz-setup">
+              <ArrowLeft className="h-4 w-4" />
+            </Button>
+          </Link>
+          <div>
+            <h1 className="text-xl font-semibold tracking-[-0.03em]" data-testid="text-quiz-setup-title">
+              {category?.name || "Quiz"}
+            </h1>
+            <p className="font-mono text-xs tabular-nums text-muted-foreground" data-testid="text-quiz-setup-count">
+              {quizPool.length} preguntas de opción múltiple
             </p>
-            <div className="grid grid-cols-2 gap-2">
-              {lengths.map((n) => (
-                <Button
-                  key={n}
-                  variant="outline"
-                  className="min-h-11"
-                  onClick={() => setSessionLength(n)}
-                  data-testid={`button-quiz-length-${n}`}
-                >
-                  {n} preguntas
-                </Button>
-              ))}
-              <Button
-                className={`${lengths.length % 2 === 0 ? "col-span-2" : ""} min-h-11`}
-                onClick={() => setSessionLength("all")}
-                data-testid="button-quiz-length-all"
-              >
-                Todas ({quizPool.length})
-              </Button>
-            </div>
-          </Card>
+          </div>
+        </div>
+        <p className="text-sm text-muted-foreground">Elige la duración del quiz.</p>
+        <div className="mt-4 grid grid-cols-2 gap-2">
+          {lengths.map((n) => (
+            <Button
+              key={n}
+              variant="outline"
+              className="h-12 rounded-2xl bg-background"
+              onClick={() => setSessionLength(n)}
+              data-testid={`button-quiz-length-${n}`}
+            >
+              <span className="font-mono tabular-nums">{n}</span> preguntas
+            </Button>
+          ))}
+          <Button
+            className={`${lengths.length % 2 === 0 ? "col-span-2" : ""} h-12 rounded-2xl`}
+            onClick={() => setSessionLength("all")}
+            data-testid="button-quiz-length-all"
+          >
+            Todas ({quizPool.length})
+          </Button>
         </div>
       </div>
     );
@@ -447,18 +448,22 @@ function QuizSession({ categoryId }: { categoryId: string }) {
             onDone={() => setShowCelebration(false)}
           />
         )}
-        <div className="h-full flex items-center justify-center px-4 sm:px-6">
+        <div className="flex min-h-[70vh] items-center justify-center px-4 sm:px-6">
           <Card className="w-full max-w-sm p-8 text-center">
-            <div className="w-12 h-12 rounded-full mx-auto mb-4 flex items-center justify-center bg-muted">
-              <Trophy className="w-6 h-6 text-foreground" />
+            <div className="mx-auto mb-5 grid h-12 w-12 place-items-center rounded-full border">
+              <Trophy className="h-5 w-5" />
             </div>
-            <h2 className="text-2xl font-semibold mb-1" data-testid="text-quiz-score">{score}%</h2>
-            <p className="text-muted-foreground text-sm mb-1" data-testid="text-quiz-detail">
+            <h2 className="font-mono text-5xl font-medium tabular-nums tracking-[-0.04em]" data-testid="text-quiz-score">
+              {score}%
+            </h2>
+            <p className="mt-2 text-sm text-muted-foreground" data-testid="text-quiz-detail">
               {correctCount} de {total} correctas
             </p>
-            <Badge variant={passed ? "default" : "secondary"} className="mb-6" data-testid="badge-quiz-result">
-              {passed ? "Aprobado" : "Sigue practicando"}
-            </Badge>
+            <div className="mb-6 mt-4">
+              <Badge className={passed ? "tone-pass border-transparent" : "tone-fail border-transparent"} data-testid="badge-quiz-result">
+                {passed ? "Aprobado" : "Sigue practicando"}
+              </Badge>
+            </div>
             {isTopScore && (
               <div className="mb-4">
                 <Badge variant="secondary" data-testid="badge-top-score">Top 3 del ranking</Badge>
@@ -487,129 +492,111 @@ function QuizSession({ categoryId }: { categoryId: string }) {
   }
 
   return (
-    <div className="h-full flex flex-col">
-      <div className="px-4 sm:px-6 py-4 border-b flex-shrink-0">
-        <div className="max-w-3xl mx-auto flex items-center justify-between gap-4 flex-wrap">
-          <div className="flex items-center gap-3">
-            <Link href="/quiz">
-              <Button variant="ghost" size="icon" className="h-11 w-11" data-testid="button-exit-quiz">
-                <ArrowLeft className="w-4 h-4" />
-              </Button>
-            </Link>
-            <div>
-              <h1 className="font-semibold text-sm leading-tight" data-testid="text-quiz-category-name">{category?.name}</h1>
-              <p className="text-xs text-muted-foreground" data-testid="text-quiz-position">Pregunta {currentIndex + 1} de {total}</p>
-            </div>
+    <div className="mx-auto max-w-2xl px-4 py-8 sm:px-6 sm:py-12">
+      <div className="flex items-center justify-between gap-3">
+        <div className="flex min-w-0 items-center gap-2">
+          <Link href="/quiz">
+            <Button variant="ghost" size="icon" className="h-9 w-9" data-testid="button-exit-quiz">
+              <ArrowLeft className="h-4 w-4" />
+            </Button>
+          </Link>
+          <div className="min-w-0">
+            <h1 className="truncate text-sm font-semibold tracking-[-0.02em]" data-testid="text-quiz-category-name">
+              {category?.name}
+            </h1>
+            <p className="font-mono text-[11px] tabular-nums text-muted-foreground" data-testid="text-quiz-position">
+              Pregunta {currentIndex + 1} de {total}
+            </p>
           </div>
-          <div className="flex items-center gap-3">
-            <label className="hidden sm:flex items-center gap-2 text-xs text-muted-foreground">
-              Efectos
-              <Switch
-                checked={effectsOn}
-                onCheckedChange={(checked) => {
-                  setEffectsOn(checked);
-                  setCelebrationsEnabled(checked);
-                }}
-                data-testid="switch-celebrations"
-              />
-            </label>
-            <Badge variant="secondary" data-testid="text-correct-count">
-              {correctCount}/{currentIndex + (answered ? 1 : 0)}
-            </Badge>
-          </div>
+        </div>
+        <div className="flex items-center gap-3">
+          <label className="hidden items-center gap-2 text-xs text-muted-foreground sm:flex">
+            Efectos
+            <Switch
+              checked={effectsOn}
+              onCheckedChange={(checked) => {
+                setEffectsOn(checked);
+                setCelebrationsEnabled(checked);
+              }}
+              data-testid="switch-celebrations"
+            />
+          </label>
+          <span className="font-mono text-xs tabular-nums text-muted-foreground" data-testid="text-correct-count">
+            {correctCount}/{currentIndex + (answered ? 1 : 0)}
+          </span>
         </div>
       </div>
 
-      <div className="px-4 sm:px-6 pt-3">
-        <div className="max-w-3xl mx-auto">
-          <Progress value={progress} className="h-1.5" data-testid="progress-quiz" />
-        </div>
-      </div>
+      <Progress value={progress} className="mt-5 h-0.5" data-testid="progress-quiz" />
 
-      <div className="flex-1 px-4 sm:px-6 py-6">
-        <div className="w-full max-w-2xl mx-auto">
-          <AnimatePresence mode="wait">
-            <motion.div
-              key={currentIndex}
-              initial={{ opacity: 0, y: 8 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -8 }}
-              transition={{ duration: 0.16 }}
-            >
-              <Card className="p-5 sm:p-6 mb-4">
-                <p className="text-xs text-muted-foreground mb-2">Pregunta</p>
-                <p className="font-medium text-base sm:text-lg leading-relaxed" data-testid="text-quiz-question">
-                  {currentQuestion.flashcard.question}
-                </p>
-              </Card>
-            </motion.div>
-          </AnimatePresence>
+      <div className="py-8">
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={currentIndex}
+            initial={{ opacity: 0, y: 8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -8 }}
+            transition={{ duration: 0.16 }}
+          >
+            <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted-foreground">Pregunta</p>
+            <p className="mt-3 text-xl font-medium leading-snug tracking-[-0.03em] sm:text-2xl" data-testid="text-quiz-question">
+              {currentQuestion.flashcard.question}
+            </p>
+          </motion.div>
+        </AnimatePresence>
 
-          <div className="space-y-2">
-            {currentQuestion.options.map((option, index) => (
+        <div className="mt-8 space-y-2">
+          {currentQuestion.options.map((option, index) => {
+            const isCorrect = answered && index === currentQuestion.correctIndex;
+            const isWrong = answered && index === selectedAnswer && index !== currentQuestion.correctIndex;
+            const dimmed = answered && !isCorrect && !isWrong;
+            return (
               <button
                 key={index}
                 onClick={() => handleAnswer(index)}
                 disabled={answered}
-                className={`w-full rounded-xl border px-4 py-3.5 text-left text-sm transition-colors disabled:cursor-default min-h-12 ${
-                  answered
-                    ? index === currentQuestion.correctIndex
-                      ? "border-primary bg-primary/10"
-                      : index === selectedAnswer
-                      ? "border-destructive/40 bg-destructive/5"
-                      : "opacity-50"
-                    : "hover:bg-accent/50 cursor-pointer"
-                }`}
+                className={`choice disabled:cursor-default ${isCorrect ? "is-correct" : ""} ${isWrong ? "is-wrong" : ""} ${dimmed ? "opacity-40" : ""}`}
                 data-testid={`button-option-${index}`}
               >
                 <div className="flex items-start gap-3">
-                  <span className="flex-shrink-0 w-6 h-6 rounded-md border flex items-center justify-center text-xs font-medium mt-0.5">
+                  <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-md border font-mono text-[11px] tabular-nums">
                     {String.fromCharCode(65 + index)}
                   </span>
-                  <span className="leading-relaxed flex-1">{option}</span>
-                  {answered && index === currentQuestion.correctIndex && (
-                    <Check className="w-4 h-4 flex-shrink-0 ml-auto mt-0.5" />
-                  )}
-                  {answered && index === selectedAnswer && index !== currentQuestion.correctIndex && (
-                    <X className="w-4 h-4 text-destructive flex-shrink-0 ml-auto mt-0.5" />
-                  )}
+                  <span className="flex-1 leading-relaxed">{option}</span>
+                  {isCorrect && <Check className="mt-0.5 h-4 w-4 shrink-0" />}
+                  {isWrong && <X className="mt-0.5 h-4 w-4 shrink-0 text-destructive" />}
                 </div>
               </button>
-            ))}
-          </div>
+            );
+          })}
+        </div>
 
-          {answered && (
-            <motion.div
-              initial={{ opacity: 0, y: 8 }}
-              animate={{ opacity: 1, y: 0 }}
-              className="mt-4 space-y-3"
-            >
-              {currentQuestion.flashcard.explanation && (
-                <div className="rounded-xl border bg-muted/40 p-4 text-sm leading-relaxed" data-testid="text-explanation">
-                  <p className="font-medium text-foreground mb-1">Explicación</p>
-                  <p className="text-muted-foreground">{currentQuestion.flashcard.explanation}</p>
-                </div>
-              )}
-              {!currentQuestion.flashcard.explanation && currentQuestion.flashcard.answer && (
-                <div className="rounded-xl border bg-muted/40 p-4 text-sm leading-relaxed" data-testid="text-explanation">
-                  <p className="font-medium text-foreground mb-1">Respuesta</p>
-                  <p className="text-muted-foreground">{currentQuestion.flashcard.answer}</p>
-                </div>
-              )}
-              <Button className="w-full min-h-11" onClick={handleNext} data-testid="button-next-question">
-                {currentIndex === total - 1 ? "Ver resultados" : "Siguiente pregunta"}
-              </Button>
-            </motion.div>
-          )}
+        {answered && (
+          <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} className="mt-6 space-y-4">
+            {(currentQuestion.flashcard.explanation || currentQuestion.flashcard.answer) && (
+              <div className="border-l border-foreground/20 pl-4" data-testid="text-explanation">
+                <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted-foreground">
+                  {currentQuestion.flashcard.explanation ? "Explicación" : "Respuesta"}
+                </p>
+                <p className="mt-2 text-sm leading-relaxed text-foreground/80">
+                  {currentQuestion.flashcard.explanation || currentQuestion.flashcard.answer}
+                </p>
+              </div>
+            )}
+            <Button className="h-11 w-full rounded-full" onClick={handleNext} data-testid="button-next-question">
+              {currentIndex === total - 1 ? "Ver resultados" : "Siguiente pregunta"}
+            </Button>
+          </motion.div>
+        )}
 
-          <div className="mt-5">
-            <KeyboardHints
-              items={[
-                { keys: "1–4 / A–D", label: "elegir" },
-                { keys: "Enter / →", label: "siguiente" },
-              ]}
-            />
-          </div>
+        <div className="mt-6">
+          <KeyboardHints
+            items={[
+              { keys: "A", label: "opción" },
+              { keys: "1–4", label: "elegir" },
+              { keys: "Enter", label: "siguiente" },
+            ]}
+          />
         </div>
       </div>
     </div>

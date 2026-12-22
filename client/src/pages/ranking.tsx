@@ -11,12 +11,12 @@ function RankEntry({ attempt, rank, categoryId }: { attempt: QuizAttempt; rank: 
       className="flex items-center gap-3 py-2"
       data-testid={`rank-entry-${categoryId}-${rank}`}
     >
-      <span className="w-5 text-xs text-muted-foreground tabular-nums">{rank + 1}</span>
-      <span className="text-sm truncate flex-1" data-testid={`text-rank-name-${categoryId}-${rank}`}>
+      <span className="w-6 font-mono text-xs tabular-nums text-muted-foreground">{String(rank + 1).padStart(2, "0")}</span>
+      <span className="flex-1 truncate text-sm" data-testid={`text-rank-name-${categoryId}-${rank}`}>
         {attempt.playerName || "Anónimo"}
       </span>
-      <span className="text-sm font-medium flex-shrink-0" data-testid={`text-rank-score-${categoryId}-${rank}`}>{score}%</span>
-      <span className="text-xs text-muted-foreground flex-shrink-0">{attempt.correctAnswers}/{attempt.totalQuestions}</span>
+      <span className="flex-shrink-0 font-mono text-sm tabular-nums" data-testid={`text-rank-score-${categoryId}-${rank}`}>{score}%</span>
+      <span className="flex-shrink-0 font-mono text-xs tabular-nums text-muted-foreground">{attempt.correctAnswers}/{attempt.totalQuestions}</span>
     </div>
   );
 }
@@ -52,10 +52,10 @@ export default function RankingPage() {
   const isLoading = catsLoading || lbLoading;
 
   return (
-    <div className="h-full overflow-auto">
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8">
-        <h1 className="text-2xl font-semibold tracking-tight" data-testid="text-ranking-title">Ranking</h1>
-        <p className="text-sm text-muted-foreground mt-1 mb-6" data-testid="text-ranking-subtitle">
+    <div>
+      <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16">
+        <h1 className="text-4xl font-semibold tracking-[-0.04em]" data-testid="text-ranking-title">Ranking</h1>
+        <p className="mb-8 mt-3 max-w-lg text-sm text-muted-foreground sm:text-base" data-testid="text-ranking-subtitle">
           Los 3 mejores puntajes de cada categoría.
         </p>
 
